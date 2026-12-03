@@ -2,6 +2,20 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.7.0 - 2026-12-03
+
+**1072 icons (+36).** Weather, transport and food: 12 icons for each, including a new `food` category.
+
+### Added (36)
+
+- Weather: `tornado`, `cloud-moon`, `cloud-moon-rain`, `cloud-hail`, `cloud-wind`, `cloud-lightning-rain`, `snowflake`, `rainbow`, `hurricane`, `moon-full`, `sunrise`, `sunset`
+- Transport and travel: `tram`, `ev-charging`, `parking`, `road`, `steering-wheel`, `luggage`, `map-pin-check`, `map-pin-off`, `sailboat`, `helicopter`, `suitcase`, `van`
+- Food and drink: `apple`, `banana`, `lemon`, `orange`, `carrot`, `steak`, `noodle-bowl`, `bread`, `ice-cream`, `cookie`, `beer-mug`, `cocktail`
+
+### Changed
+
+- New category `food` with 12 icons. `weather` grows from 18 to 30 icons and `transport` from 16 to 28.
+
 ## 0.6.0 - 2026-11-19
 
 **1036 icons (+36).** Charts and music: 18 new chart types and 18 icons for players, playlists and audio gear. From this release on, icon names (slugs) are locked: they are not renamed or removed without a major version. The React and Vue packages, `@mojilibrary/react` and `@mojilibrary/vue`, are published with this version.

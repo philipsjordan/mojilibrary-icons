@@ -1,12 +1,13 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "releases": {
     "0.1.0": "2026-10-01",
     "0.2.0": "2026-10-03",
     "0.3.0": "2026-10-05",
     "0.4.0": "2026-10-22",
     "0.5.0": "2026-11-08",
-    "0.6.0": "2026-11-19"
+    "0.6.0": "2026-11-19",
+    "0.7.0": "2026-12-03"
   },
   "icons": [
     {
@@ -442,6 +443,26 @@
       ],
       "file": "angle.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "apple",
+      "displayName": "Apple",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "red-apple"
+      ],
+      "keywords": [
+        "apple",
+        "red-apple",
+        "fruit",
+        "healthy",
+        "snack",
+        "food",
+        "grocery"
+      ],
+      "file": "apple.svg",
+      "added": "0.7.0"
     },
     {
       "name": "archive",
@@ -1441,6 +1462,26 @@
       "added": "0.1.0"
     },
     {
+      "name": "banana",
+      "displayName": "Banana",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "bananas"
+      ],
+      "keywords": [
+        "banana",
+        "bananas",
+        "fruit",
+        "healthy",
+        "snack",
+        "food",
+        "grocery"
+      ],
+      "file": "banana.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "banknote",
       "displayName": "Banknote",
       "category": "object",
@@ -1653,6 +1694,29 @@
       ],
       "file": "bed-2.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "beer-mug",
+      "displayName": "Beer Mug",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "beer",
+        "pint"
+      ],
+      "keywords": [
+        "beer-mug",
+        "beer",
+        "pint",
+        "drink",
+        "pub",
+        "bar",
+        "alcohol",
+        "cheers",
+        "foam"
+      ],
+      "file": "beer-mug.svg",
+      "added": "0.7.0"
     },
     {
       "name": "bell",
@@ -2291,6 +2355,28 @@
       ],
       "file": "bot.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "bread",
+      "displayName": "Bread",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "toast",
+        "loaf"
+      ],
+      "keywords": [
+        "bread",
+        "toast",
+        "loaf",
+        "bakery",
+        "slice",
+        "breakfast",
+        "food",
+        "sandwich"
+      ],
+      "file": "bread.svg",
+      "added": "0.7.0"
     },
     {
       "name": "briefcase",
@@ -2976,6 +3062,26 @@
       ],
       "file": "car.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "carrot",
+      "displayName": "Carrot",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "root-vegetable"
+      ],
+      "keywords": [
+        "carrot",
+        "root-vegetable",
+        "vegetable",
+        "healthy",
+        "garden",
+        "food",
+        "grocery"
+      ],
+      "file": "carrot.svg",
+      "added": "0.7.0"
     },
     {
       "name": "cast",
@@ -5649,6 +5755,28 @@
       "added": "0.2.0"
     },
     {
+      "name": "cloud-hail",
+      "displayName": "Cloud Hail",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "hail",
+        "hailstorm"
+      ],
+      "keywords": [
+        "cloud-hail",
+        "hail",
+        "hailstorm",
+        "ice",
+        "storm",
+        "cloud",
+        "weather",
+        "forecast"
+      ],
+      "file": "cloud-hail.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "cloud-info",
       "displayName": "Cloud Info",
       "category": "dev",
@@ -5687,6 +5815,28 @@
       "added": "0.1.0"
     },
     {
+      "name": "cloud-lightning-rain",
+      "displayName": "Cloud Lightning Rain",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "thunderstorm",
+        "thunder"
+      ],
+      "keywords": [
+        "cloud-lightning-rain",
+        "thunderstorm",
+        "thunder",
+        "storm",
+        "lightning",
+        "rain",
+        "cloud",
+        "weather"
+      ],
+      "file": "cloud-lightning-rain.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "cloud-lock",
       "displayName": "Cloud Lock",
       "category": "dev",
@@ -5720,6 +5870,52 @@
       ],
       "file": "cloud-minus.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "cloud-moon",
+      "displayName": "Cloud Moon",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "partly-cloudy-night",
+        "cloudy-night"
+      ],
+      "keywords": [
+        "cloud-moon",
+        "partly-cloudy-night",
+        "cloudy-night",
+        "night",
+        "forecast",
+        "cloud",
+        "moon",
+        "weather"
+      ],
+      "file": "cloud-moon.svg",
+      "added": "0.7.0"
+    },
+    {
+      "name": "cloud-moon-rain",
+      "displayName": "Cloud Moon Rain",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "night-rain",
+        "rainy-night"
+      ],
+      "keywords": [
+        "cloud-moon-rain",
+        "night-rain",
+        "rainy-night",
+        "night",
+        "rain",
+        "shower",
+        "cloud",
+        "moon",
+        "weather",
+        "forecast"
+      ],
+      "file": "cloud-moon-rain.svg",
+      "added": "0.7.0"
     },
     {
       "name": "cloud-off-1",
@@ -5921,6 +6117,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "cloud-wind",
+      "displayName": "Cloud Wind",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "windy",
+        "cloudy-wind"
+      ],
+      "keywords": [
+        "cloud-wind",
+        "windy",
+        "cloudy-wind",
+        "wind",
+        "breeze",
+        "gust",
+        "cloud",
+        "weather",
+        "forecast"
+      ],
+      "file": "cloud-wind.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "cloud-x",
       "displayName": "Cloud X",
       "category": "dev",
@@ -5937,6 +6156,29 @@
       ],
       "file": "cloud-x.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "cocktail",
+      "displayName": "Cocktail",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "drink",
+        "martini"
+      ],
+      "keywords": [
+        "cocktail",
+        "drink",
+        "martini",
+        "glass",
+        "bar",
+        "alcohol",
+        "party",
+        "cheers",
+        "beverage"
+      ],
+      "file": "cocktail.svg",
+      "added": "0.7.0"
     },
     {
       "name": "code",
@@ -6388,6 +6630,28 @@
       ],
       "file": "contrast.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "cookie",
+      "displayName": "Cookie",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "biscuit"
+      ],
+      "keywords": [
+        "cookie",
+        "biscuit",
+        "snack",
+        "sweet",
+        "bakery",
+        "food",
+        "cookies",
+        "consent",
+        "privacy"
+      ],
+      "file": "cookie.svg",
+      "added": "0.7.0"
     },
     {
       "name": "copy",
@@ -8538,6 +8802,32 @@
       ],
       "file": "eraser.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "ev-charging",
+      "displayName": "EV Charging",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "charging-station",
+        "charger",
+        "electric-vehicle"
+      ],
+      "keywords": [
+        "ev-charging",
+        "charging-station",
+        "charger",
+        "electric-vehicle",
+        "ev",
+        "electric",
+        "car",
+        "charge",
+        "plug",
+        "energy",
+        "station"
+      ],
+      "file": "ev-charging.svg",
+      "added": "0.7.0"
     },
     {
       "name": "exclude",
@@ -12266,6 +12556,28 @@
       "added": "0.6.0"
     },
     {
+      "name": "helicopter",
+      "displayName": "Helicopter",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "chopper",
+        "heli"
+      ],
+      "keywords": [
+        "helicopter",
+        "chopper",
+        "heli",
+        "aircraft",
+        "flight",
+        "air",
+        "rotor",
+        "rescue"
+      ],
+      "file": "helicopter.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "help-circle",
       "displayName": "Help",
       "category": "feedback",
@@ -12520,6 +12832,53 @@
       ],
       "file": "hue.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "hurricane",
+      "displayName": "Hurricane",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "typhoon",
+        "tropical-storm"
+      ],
+      "keywords": [
+        "hurricane",
+        "typhoon",
+        "tropical-storm",
+        "storm",
+        "spiral",
+        "cyclone",
+        "wind",
+        "weather",
+        "severe"
+      ],
+      "file": "hurricane.svg",
+      "added": "0.7.0"
+    },
+    {
+      "name": "ice-cream",
+      "displayName": "Ice Cream",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "icecream",
+        "gelato",
+        "cone"
+      ],
+      "keywords": [
+        "ice-cream",
+        "icecream",
+        "gelato",
+        "cone",
+        "dessert",
+        "sweet",
+        "summer",
+        "food",
+        "treat"
+      ],
+      "file": "ice-cream.svg",
+      "added": "0.7.0"
     },
     {
       "name": "id-card",
@@ -13030,6 +13389,28 @@
       "added": "0.2.0"
     },
     {
+      "name": "lemon",
+      "displayName": "Lemon",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "citrus",
+        "lime"
+      ],
+      "keywords": [
+        "lemon",
+        "citrus",
+        "lime",
+        "fruit",
+        "sour",
+        "food",
+        "grocery",
+        "drink"
+      ],
+      "file": "lemon.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "life-buoy",
       "displayName": "Life Buoy",
       "category": "object",
@@ -13193,6 +13574,29 @@
       ],
       "file": "log-out.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "luggage",
+      "displayName": "Luggage",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "baggage",
+        "travel-case"
+      ],
+      "keywords": [
+        "luggage",
+        "baggage",
+        "travel-case",
+        "travel",
+        "suitcase",
+        "bag",
+        "trip",
+        "holiday",
+        "airport"
+      ],
+      "file": "luggage.svg",
+      "added": "0.7.0"
     },
     {
       "name": "lyrics",
@@ -13875,6 +14279,52 @@
       "added": "0.1.0"
     },
     {
+      "name": "map-pin-check",
+      "displayName": "Map Pin Check",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "location-confirmed",
+        "place-saved"
+      ],
+      "keywords": [
+        "map-pin-check",
+        "location-confirmed",
+        "place-saved",
+        "map",
+        "pin",
+        "location",
+        "verified",
+        "visited",
+        "done"
+      ],
+      "file": "map-pin-check.svg",
+      "added": "0.7.0"
+    },
+    {
+      "name": "map-pin-off",
+      "displayName": "Map Pin Off",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "location-off",
+        "no-location"
+      ],
+      "keywords": [
+        "map-pin-off",
+        "location-off",
+        "no-location",
+        "map",
+        "pin",
+        "location",
+        "disabled",
+        "hidden",
+        "privacy"
+      ],
+      "file": "map-pin-off.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "mask",
       "displayName": "Mask",
       "category": "effects",
@@ -14256,6 +14706,28 @@
       "added": "0.1.0"
     },
     {
+      "name": "moon-full",
+      "displayName": "Moon Full",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "full-moon",
+        "moon-phase"
+      ],
+      "keywords": [
+        "moon-full",
+        "full-moon",
+        "moon-phase",
+        "moon",
+        "night",
+        "lunar",
+        "crater",
+        "astronomy"
+      ],
+      "file": "moon-full.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "more-horizontal",
       "displayName": "More Horizontal",
       "category": "action",
@@ -14464,6 +14936,29 @@
       "added": "0.5.0"
     },
     {
+      "name": "noodle-bowl",
+      "displayName": "Noodle Bowl",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "ramen",
+        "noodles"
+      ],
+      "keywords": [
+        "noodle-bowl",
+        "ramen",
+        "noodles",
+        "food",
+        "soup",
+        "chopsticks",
+        "asian",
+        "meal",
+        "bowl"
+      ],
+      "file": "noodle-bowl.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "opacity",
       "displayName": "Opacity",
       "category": "effects",
@@ -14482,6 +14977,28 @@
       ],
       "file": "opacity.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "orange",
+      "displayName": "Orange",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "tangerine",
+        "mandarin"
+      ],
+      "keywords": [
+        "orange",
+        "tangerine",
+        "mandarin",
+        "fruit",
+        "citrus",
+        "juice",
+        "food",
+        "grocery"
+      ],
+      "file": "orange.svg",
+      "added": "0.7.0"
     },
     {
       "name": "package",
@@ -14641,6 +15158,28 @@
       ],
       "file": "paperclip-2.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "parking",
+      "displayName": "Parking",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "parking-spot",
+        "car-park"
+      ],
+      "keywords": [
+        "parking",
+        "parking-spot",
+        "car-park",
+        "park",
+        "sign",
+        "garage",
+        "car",
+        "p"
+      ],
+      "file": "parking.svg",
+      "added": "0.7.0"
     },
     {
       "name": "pause",
@@ -15359,6 +15898,26 @@
       "added": "0.6.0"
     },
     {
+      "name": "rainbow",
+      "displayName": "Rainbow",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "pride-arc"
+      ],
+      "keywords": [
+        "rainbow",
+        "pride-arc",
+        "colour",
+        "spectrum",
+        "after rain",
+        "sky",
+        "weather"
+      ],
+      "file": "rainbow.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "receipt",
       "displayName": "Receipt",
       "category": "commerce",
@@ -15902,6 +16461,28 @@
       "added": "0.4.0"
     },
     {
+      "name": "road",
+      "displayName": "Road",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "highway",
+        "street"
+      ],
+      "keywords": [
+        "road",
+        "highway",
+        "street",
+        "route",
+        "lane",
+        "drive",
+        "traffic",
+        "journey"
+      ],
+      "file": "road.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "rotate-clock",
       "displayName": "Rotate Clock",
       "category": "action",
@@ -16114,6 +16695,30 @@
       ],
       "file": "ruler.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "sailboat",
+      "displayName": "Sailboat",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "boat",
+        "sailing",
+        "yacht"
+      ],
+      "keywords": [
+        "sailboat",
+        "boat",
+        "sailing",
+        "yacht",
+        "sea",
+        "water",
+        "ship",
+        "marine",
+        "holiday"
+      ],
+      "file": "sailboat.svg",
+      "added": "0.7.0"
     },
     {
       "name": "sankey-chart",
@@ -17880,6 +18485,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "snowflake",
+      "displayName": "Snowflake",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "snow",
+        "frost",
+        "freeze"
+      ],
+      "keywords": [
+        "snowflake",
+        "snow",
+        "frost",
+        "freeze",
+        "winter",
+        "cold",
+        "ice",
+        "weather"
+      ],
+      "file": "snowflake.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "song",
       "displayName": "Song",
       "category": "media",
@@ -18386,6 +19014,50 @@
       "added": "0.4.0"
     },
     {
+      "name": "steak",
+      "displayName": "Steak",
+      "category": "food",
+      "tags": [],
+      "aliases": [
+        "meat",
+        "beef"
+      ],
+      "keywords": [
+        "steak",
+        "meat",
+        "beef",
+        "food",
+        "grill",
+        "butcher",
+        "dinner",
+        "protein"
+      ],
+      "file": "steak.svg",
+      "added": "0.7.0"
+    },
+    {
+      "name": "steering-wheel",
+      "displayName": "Steering Wheel",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "wheel",
+        "driving"
+      ],
+      "keywords": [
+        "steering-wheel",
+        "wheel",
+        "driving",
+        "drive",
+        "car",
+        "driver",
+        "control",
+        "vehicle"
+      ],
+      "file": "steering-wheel.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "sticker-circle",
       "displayName": "Sticker Circle",
       "category": "object",
@@ -18525,6 +19197,31 @@
       "added": "0.5.0"
     },
     {
+      "name": "suitcase",
+      "displayName": "Suitcase",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "rolling-suitcase",
+        "trolley-bag",
+        "carry-on"
+      ],
+      "keywords": [
+        "suitcase",
+        "rolling-suitcase",
+        "trolley-bag",
+        "carry-on",
+        "travel",
+        "luggage",
+        "baggage",
+        "trip",
+        "airport",
+        "cabin"
+      ],
+      "file": "suitcase.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "sun",
       "displayName": "Sun",
       "category": "weather",
@@ -18548,6 +19245,50 @@
       ],
       "file": "sun.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "sunrise",
+      "displayName": "Sunrise",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "dawn",
+        "morning"
+      ],
+      "keywords": [
+        "sunrise",
+        "dawn",
+        "morning",
+        "sun",
+        "horizon",
+        "daybreak",
+        "weather",
+        "time"
+      ],
+      "file": "sunrise.svg",
+      "added": "0.7.0"
+    },
+    {
+      "name": "sunset",
+      "displayName": "Sunset",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "dusk",
+        "evening"
+      ],
+      "keywords": [
+        "sunset",
+        "dusk",
+        "evening",
+        "sun",
+        "horizon",
+        "nightfall",
+        "weather",
+        "time"
+      ],
+      "file": "sunset.svg",
+      "added": "0.7.0"
     },
     {
       "name": "tablet-1",
@@ -19077,6 +19818,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "tornado",
+      "displayName": "Tornado",
+      "category": "weather",
+      "tags": [],
+      "aliases": [
+        "twister",
+        "cyclone",
+        "funnel cloud"
+      ],
+      "keywords": [
+        "tornado",
+        "twister",
+        "cyclone",
+        "funnel cloud",
+        "storm",
+        "wind",
+        "severe",
+        "weather"
+      ],
+      "file": "tornado.svg",
+      "added": "0.7.0"
+    },
+    {
       "name": "train",
       "displayName": "Train",
       "category": "transport",
@@ -19100,6 +19864,30 @@
       ],
       "file": "train.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "tram",
+      "displayName": "Tram",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "streetcar",
+        "light-rail",
+        "trolley-car"
+      ],
+      "keywords": [
+        "tram",
+        "streetcar",
+        "light-rail",
+        "trolley-car",
+        "public transport",
+        "rail",
+        "commute",
+        "city",
+        "transit"
+      ],
+      "file": "tram.svg",
+      "added": "0.7.0"
     },
     {
       "name": "trash",
@@ -20223,6 +21011,30 @@
       ],
       "file": "users.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "van",
+      "displayName": "Van",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "minivan",
+        "minibus",
+        "camper"
+      ],
+      "keywords": [
+        "van",
+        "minivan",
+        "minibus",
+        "camper",
+        "vehicle",
+        "bus",
+        "delivery",
+        "travel",
+        "drive"
+      ],
+      "file": "van.svg",
+      "added": "0.7.0"
     },
     {
       "name": "vector",
