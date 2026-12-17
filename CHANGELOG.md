@@ -2,6 +2,20 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.8.0 - 2026-12-18
+
+**1108 icons (+36).** Sports, attachments and the editor toolbar: 12 icons for each, including a new `sports` category.
+
+### Added (36)
+
+- Sports: `basketball`, `tennis-ball`, `volleyball`, `baseball`, `american-football`, `golf-ball`, `ping-pong`, `soccer-field`, `basketball-court`, `tennis-court`, `bowling-ball`, `fishing-rod`
+- Attachments and modifiers: `folder-attachment`, `file-attachment`, `clipboard-attachment`, `mail-attachment`, `chat-attachment`, `calendar-attachment`, `receipt-attachment`, `credit-card-connection`, `image-plus`, `image-edit`, `frame-lock`, `frame-sparkle`
+- Editor: `bold`, `italic`, `underline`, `strikethrough`, `link`, `list-ordered`, `list-check`, `quote`, `table`, `code-block`, `typeface-sans`, `typeface-serif`
+
+### Changed
+
+- New category `sports` with 12 icons. `text` grows from 13 to 25 icons.
+
 ## 0.7.0 - 2026-12-03
 
 **1072 icons (+36).** Weather, transport and food: 12 icons for each, including a new `food` category.
