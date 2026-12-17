@@ -16,6 +16,10 @@ All notable changes to the icon set. One version for the whole library, followin
 
 - New category `sports` with 12 icons. `text` grows from 13 to 25 icons.
 
+### Fixed
+
+- Tag icons: the hole dot is fatter and now follows the stroke width (a 1px dot plus the icon's stroke, 3px at the default 2px). Applies to `tag`, `tag-check`, `tag-close`, `tag-minus`, `tag-plus`, `tag-search`, `tag-up`, `tag-down`, `tag-left` and `tag-right`.
+
 ## 0.7.0 - 2026-12-03
 
 **1072 icons (+36).** Weather, transport and food: 12 icons for each, including a new `food` category.
