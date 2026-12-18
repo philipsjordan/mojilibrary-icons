@@ -2,6 +2,26 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.8.0 - 2026-12-18
+
+**1108 icons (+36).** Sports, attachments and the editor toolbar: 12 icons for each, including a new `sports` category.
+
+### Added (36)
+
+- Sports: `basketball`, `tennis-ball`, `volleyball`, `baseball`, `american-football`, `golf-ball`, `ping-pong`, `soccer-field`, `basketball-court`, `tennis-court`, `bowling-ball`, `fishing-rod`
+- Attachments and modifiers: `folder-attachment`, `file-attachment`, `clipboard-attachment`, `mail-attachment`, `chat-attachment`, `calendar-attachment`, `receipt-attachment`, `credit-card-connection`, `image-plus`, `image-edit`, `frame-lock`, `frame-sparkle`
+- Editor: `bold`, `italic`, `underline`, `strikethrough`, `link`, `list-ordered`, `list-check`, `quote`, `table`, `code-block`, `typeface-sans`, `typeface-serif`
+
+### Changed
+
+- New category `sports` with 12 icons. `text` grows from 13 to 25 icons.
+- AI sparkle modifier: a new sparkle with straighter, sharper points, same 5x5 size and spot. Applies to all 25 sparkle and AI modifiers: `alarm-clock-sparkle`, `bell-sparkle`, `calendar-sparkle`, `chat-dictation-ai`, `chat-sparkle`, `clipboard-sparkle`, `clipboard-text-sparkle`, `clock-sparkle`, `credit-card-sparkle`, `database-sparkle`, `edit-ai`, `file-sparkle`, `folder-sparkle`, `frame-sparkle`, `git-branch-sparkle`, `git-merge-sparkle`, `heart-sparkle`, `mail-sparkle`, `paintbrush-sparkle`, `quill-ai`, `receipt-sparkle`, `shield-sparkle-1`, `shield-sparkle-2`, `shopping-bag-sparkle` and `user-sparkle`.
+- `cpu`: new base, a bigger chip body and core with shorter pins.
+
+### Fixed
+
+- Tag icons: the hole dot is fatter and now follows the stroke width (a 1px dot plus the icon's stroke, 3px at the default 2px). Applies to `tag`, `tag-check`, `tag-close`, `tag-minus`, `tag-plus`, `tag-search`, `tag-up`, `tag-down`, `tag-left` and `tag-right`.
+
 ## 0.7.0 - 2026-12-03
 
 **1072 icons (+36).** Weather, transport and food: 12 icons for each, including a new `food` category.

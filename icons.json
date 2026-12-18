@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "releases": {
     "0.1.0": "2026-10-01",
     "0.2.0": "2026-10-03",
@@ -7,7 +7,8 @@
     "0.4.0": "2026-10-22",
     "0.5.0": "2026-11-08",
     "0.6.0": "2026-11-19",
-    "0.7.0": "2026-12-03"
+    "0.7.0": "2026-12-03",
+    "0.8.0": "2026-12-18"
   },
   "icons": [
     {
@@ -339,6 +340,27 @@
       ],
       "file": "align-top.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "american-football",
+      "displayName": "American Football",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "football",
+        "rugby-ball"
+      ],
+      "keywords": [
+        "american-football",
+        "football",
+        "rugby-ball",
+        "sport",
+        "ball",
+        "nfl",
+        "touchdown"
+      ],
+      "file": "american-football.svg",
+      "added": "0.8.0"
     },
     {
       "name": "anchor",
@@ -1529,6 +1551,64 @@
       "added": "0.1.0"
     },
     {
+      "name": "baseball",
+      "displayName": "Baseball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "softball"
+      ],
+      "keywords": [
+        "baseball",
+        "softball",
+        "sport",
+        "ball",
+        "bat",
+        "pitch"
+      ],
+      "file": "baseball.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "basketball",
+      "displayName": "Basketball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "hoops"
+      ],
+      "keywords": [
+        "basketball",
+        "hoops",
+        "sport",
+        "ball",
+        "game",
+        "team",
+        "court"
+      ],
+      "file": "basketball.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "basketball-court",
+      "displayName": "Basketball Court",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "court"
+      ],
+      "keywords": [
+        "basketball-court",
+        "court",
+        "sport",
+        "basketball",
+        "field",
+        "game"
+      ],
+      "file": "basketball-court.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "battery-alert",
       "displayName": "Battery Alert",
       "category": "device",
@@ -2243,6 +2323,27 @@
       "added": "0.5.0"
     },
     {
+      "name": "bold",
+      "displayName": "Bold",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "text-bold",
+        "strong"
+      ],
+      "keywords": [
+        "bold",
+        "text-bold",
+        "strong",
+        "text",
+        "format",
+        "editor",
+        "typography"
+      ],
+      "file": "bold.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "book",
       "displayName": "Book",
       "category": "object",
@@ -2355,6 +2456,25 @@
       ],
       "file": "bot.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "bowling-ball",
+      "displayName": "Bowling Ball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "bowling"
+      ],
+      "keywords": [
+        "bowling-ball",
+        "bowling",
+        "sport",
+        "ball",
+        "alley",
+        "strike"
+      ],
+      "file": "bowling-ball.svg",
+      "added": "0.8.0"
     },
     {
       "name": "bread",
@@ -2537,6 +2657,28 @@
       ],
       "file": "calendar-add.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "calendar-attachment",
+      "displayName": "Calendar Attachment",
+      "category": "time",
+      "tags": [],
+      "aliases": [
+        "event-attachment",
+        "calendar-paperclip"
+      ],
+      "keywords": [
+        "calendar-attachment",
+        "event-attachment",
+        "calendar-paperclip",
+        "calendar",
+        "event",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "calendar-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "calendar-backward",
@@ -3191,6 +3333,28 @@
       ],
       "file": "chat.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "chat-attachment",
+      "displayName": "Chat Attachment",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "message-attachment",
+        "chat-paperclip"
+      ],
+      "keywords": [
+        "chat-attachment",
+        "message-attachment",
+        "chat-paperclip",
+        "chat",
+        "message",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "chat-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "chat-bookmark",
@@ -4580,6 +4744,25 @@
       ],
       "file": "clipboard.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "clipboard-attachment",
+      "displayName": "Clipboard Attachment",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "clipboard-paperclip"
+      ],
+      "keywords": [
+        "clipboard-attachment",
+        "clipboard-paperclip",
+        "clipboard",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "clipboard-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "clipboard-check",
@@ -6231,6 +6414,28 @@
       "added": "0.1.0"
     },
     {
+      "name": "code-block",
+      "displayName": "Code Block",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "code-snippet",
+        "pre"
+      ],
+      "keywords": [
+        "code-block",
+        "code-snippet",
+        "pre",
+        "code",
+        "block",
+        "snippet",
+        "editor",
+        "markdown"
+      ],
+      "file": "code-block.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "coffee-1",
       "displayName": "Coffee 1",
       "category": "object",
@@ -6860,6 +7065,29 @@
       ],
       "file": "credit-card-check.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "credit-card-connection",
+      "displayName": "Credit Card Connection",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "contactless",
+        "tap-to-pay",
+        "nfc-payment"
+      ],
+      "keywords": [
+        "credit-card-connection",
+        "contactless",
+        "tap-to-pay",
+        "nfc-payment",
+        "credit card",
+        "payment",
+        "nfc",
+        "wireless"
+      ],
+      "file": "credit-card-connection.svg",
+      "added": "0.8.0"
     },
     {
       "name": "credit-card-down",
@@ -9179,6 +9407,30 @@
       "added": "0.1.0"
     },
     {
+      "name": "file-attachment",
+      "displayName": "File Attachment",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "file-paperclip",
+        "attach-file",
+        "document-attachment"
+      ],
+      "keywords": [
+        "file-attachment",
+        "file-paperclip",
+        "attach-file",
+        "document-attachment",
+        "file",
+        "document",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "file-attachment.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "file-bookmark",
       "displayName": "File Bookmark",
       "category": "file",
@@ -10017,6 +10269,26 @@
       "added": "0.1.0"
     },
     {
+      "name": "fishing-rod",
+      "displayName": "Fishing Rod",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "fishing"
+      ],
+      "keywords": [
+        "fishing-rod",
+        "fishing",
+        "hobby",
+        "fish",
+        "rod",
+        "outdoor",
+        "angling"
+      ],
+      "file": "fishing-rod.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "flag",
       "displayName": "Flag",
       "category": "object",
@@ -10175,6 +10447,27 @@
       ],
       "file": "folder.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "folder-attachment",
+      "displayName": "Folder Attachment",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "folder-paperclip",
+        "attach-folder"
+      ],
+      "keywords": [
+        "folder-attachment",
+        "folder-paperclip",
+        "attach-folder",
+        "folder",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "folder-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "folder-bookmarked",
@@ -11173,6 +11466,27 @@
       "added": "0.5.0"
     },
     {
+      "name": "frame-lock",
+      "displayName": "Frame Lock",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "locked-frame",
+        "lock-frame"
+      ],
+      "keywords": [
+        "frame-lock",
+        "locked-frame",
+        "lock-frame",
+        "frame",
+        "artboard",
+        "lock",
+        "locked"
+      ],
+      "file": "frame-lock.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "frame-plus",
       "displayName": "Frame Plus",
       "category": "design",
@@ -11190,6 +11504,29 @@
       ],
       "file": "frame-plus.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "frame-sparkle",
+      "displayName": "Frame Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-frame",
+        "magic-frame"
+      ],
+      "keywords": [
+        "frame-sparkle",
+        "ai-frame",
+        "magic-frame",
+        "frame",
+        "artboard",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "frame-sparkle.svg",
+      "added": "0.8.0"
     },
     {
       "name": "frown",
@@ -11843,6 +12180,25 @@
       ],
       "file": "globe.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "golf-ball",
+      "displayName": "Golf Ball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "golf"
+      ],
+      "keywords": [
+        "golf-ball",
+        "golf",
+        "sport",
+        "ball",
+        "course",
+        "tee"
+      ],
+      "file": "golf-ball.svg",
+      "added": "0.8.0"
     },
     {
       "name": "gradient",
@@ -12942,6 +13298,51 @@
       "added": "0.1.0"
     },
     {
+      "name": "image-edit",
+      "displayName": "Image Edit",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "edit-image",
+        "image-pencil"
+      ],
+      "keywords": [
+        "image-edit",
+        "edit-image",
+        "image-pencil",
+        "image",
+        "picture",
+        "photo",
+        "edit",
+        "pencil"
+      ],
+      "file": "image-edit.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "image-plus",
+      "displayName": "Image Plus",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "add-image",
+        "image-add"
+      ],
+      "keywords": [
+        "image-plus",
+        "add-image",
+        "image-add",
+        "image",
+        "picture",
+        "photo",
+        "add",
+        "new",
+        "upload"
+      ],
+      "file": "image-plus.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "inbox",
       "displayName": "Inbox",
       "category": "communication",
@@ -13094,6 +13495,27 @@
       ],
       "file": "issues.svg",
       "added": "0.4.0"
+    },
+    {
+      "name": "italic",
+      "displayName": "Italic",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "text-italic",
+        "emphasis"
+      ],
+      "keywords": [
+        "italic",
+        "text-italic",
+        "emphasis",
+        "text",
+        "format",
+        "editor",
+        "typography"
+      ],
+      "file": "italic.svg",
+      "added": "0.8.0"
     },
     {
       "name": "kanban",
@@ -13452,6 +13874,27 @@
       "added": "0.1.0"
     },
     {
+      "name": "link",
+      "displayName": "Link",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "hyperlink",
+        "url",
+        "chain"
+      ],
+      "keywords": [
+        "link",
+        "hyperlink",
+        "url",
+        "chain",
+        "web",
+        "editor"
+      ],
+      "file": "link.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "list",
       "displayName": "List",
       "category": "layout",
@@ -13472,6 +13915,51 @@
       ],
       "file": "list.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "list-check",
+      "displayName": "List Check",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "checklist",
+        "task-list",
+        "todo-list"
+      ],
+      "keywords": [
+        "list-check",
+        "checklist",
+        "task-list",
+        "todo-list",
+        "list",
+        "check",
+        "tasks",
+        "todo",
+        "editor"
+      ],
+      "file": "list-check.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "list-ordered",
+      "displayName": "List Ordered",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "numbered-list",
+        "ordered-list"
+      ],
+      "keywords": [
+        "list-ordered",
+        "numbered-list",
+        "ordered-list",
+        "list",
+        "numbers",
+        "ordered",
+        "editor"
+      ],
+      "file": "list-ordered.svg",
+      "added": "0.8.0"
     },
     {
       "name": "loader",
@@ -13660,6 +14148,28 @@
       ],
       "file": "mail.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "mail-attachment",
+      "displayName": "Mail Attachment",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "email-attachment",
+        "mail-paperclip"
+      ],
+      "keywords": [
+        "mail-attachment",
+        "email-attachment",
+        "mail-paperclip",
+        "mail",
+        "email",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "mail-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "mail-bookmark",
@@ -15475,6 +15985,25 @@
       "added": "0.1.0"
     },
     {
+      "name": "ping-pong",
+      "displayName": "Ping Pong",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "table-tennis"
+      ],
+      "keywords": [
+        "ping-pong",
+        "table-tennis",
+        "sport",
+        "paddle",
+        "bat",
+        "ball"
+      ],
+      "file": "ping-pong.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "pixel-grid",
       "displayName": "Pixel Grid",
       "category": "design",
@@ -15876,6 +16405,25 @@
       "added": "0.2.0"
     },
     {
+      "name": "quote",
+      "displayName": "Quote",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "blockquote",
+        "quotation"
+      ],
+      "keywords": [
+        "quote",
+        "blockquote",
+        "quotation",
+        "citation",
+        "editor"
+      ],
+      "file": "quote.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "radar-chart",
       "displayName": "Radar Chart",
       "category": "chart",
@@ -15936,6 +16484,28 @@
       ],
       "file": "receipt.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "receipt-attachment",
+      "displayName": "Receipt Attachment",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "invoice-attachment",
+        "receipt-paperclip"
+      ],
+      "keywords": [
+        "receipt-attachment",
+        "invoice-attachment",
+        "receipt-paperclip",
+        "receipt",
+        "invoice",
+        "bill",
+        "attachment",
+        "paperclip"
+      ],
+      "file": "receipt-attachment.svg",
+      "added": "0.8.0"
     },
     {
       "name": "receipt-check",
@@ -18508,6 +19078,28 @@
       "added": "0.7.0"
     },
     {
+      "name": "soccer-field",
+      "displayName": "Soccer Field",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "football-pitch",
+        "pitch"
+      ],
+      "keywords": [
+        "soccer-field",
+        "football-pitch",
+        "pitch",
+        "sport",
+        "field",
+        "soccer",
+        "match",
+        "stadium"
+      ],
+      "file": "soccer-field.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "song",
       "displayName": "Song",
       "category": "media",
@@ -19176,6 +19768,27 @@
       "added": "0.1.0"
     },
     {
+      "name": "strikethrough",
+      "displayName": "Strikethrough",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "text-strikethrough",
+        "strike"
+      ],
+      "keywords": [
+        "strikethrough",
+        "text-strikethrough",
+        "strike",
+        "text",
+        "format",
+        "delete",
+        "editor"
+      ],
+      "file": "strikethrough.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "subtract",
       "displayName": "Subtract",
       "category": "design",
@@ -19289,6 +19902,27 @@
       ],
       "file": "sunset.svg",
       "added": "0.7.0"
+    },
+    {
+      "name": "table",
+      "displayName": "Table",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "grid-table",
+        "data-table"
+      ],
+      "keywords": [
+        "table",
+        "grid-table",
+        "data-table",
+        "grid",
+        "rows",
+        "columns",
+        "editor"
+      ],
+      "file": "table.svg",
+      "added": "0.8.0"
     },
     {
       "name": "tablet-1",
@@ -19538,6 +20172,44 @@
       ],
       "file": "target.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "tennis-ball",
+      "displayName": "Tennis Ball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "tennis"
+      ],
+      "keywords": [
+        "tennis-ball",
+        "tennis",
+        "sport",
+        "ball",
+        "racket",
+        "match"
+      ],
+      "file": "tennis-ball.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "tennis-court",
+      "displayName": "Tennis Court",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "court"
+      ],
+      "keywords": [
+        "tennis-court",
+        "court",
+        "sport",
+        "tennis",
+        "field",
+        "match"
+      ],
+      "file": "tennis-court.svg",
+      "added": "0.8.0"
     },
     {
       "name": "terminal",
@@ -20235,6 +20907,47 @@
       "added": "0.2.0"
     },
     {
+      "name": "typeface-sans",
+      "displayName": "Typeface Sans",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "font-sans",
+        "sans-serif"
+      ],
+      "keywords": [
+        "typeface-sans",
+        "font-sans",
+        "sans-serif",
+        "font",
+        "typeface",
+        "sans",
+        "typography"
+      ],
+      "file": "typeface-sans.svg",
+      "added": "0.8.0"
+    },
+    {
+      "name": "typeface-serif",
+      "displayName": "Typeface Serif",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "font-serif",
+        "serif"
+      ],
+      "keywords": [
+        "typeface-serif",
+        "font-serif",
+        "serif",
+        "font",
+        "typeface",
+        "typography"
+      ],
+      "file": "typeface-serif.svg",
+      "added": "0.8.0"
+    },
+    {
       "name": "umbrella",
       "displayName": "Umbrella",
       "category": "weather",
@@ -20252,6 +20965,25 @@
       ],
       "file": "umbrella.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "underline",
+      "displayName": "Underline",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "text-underline"
+      ],
+      "keywords": [
+        "underline",
+        "text-underline",
+        "text",
+        "format",
+        "editor",
+        "typography"
+      ],
+      "file": "underline.svg",
+      "added": "0.8.0"
     },
     {
       "name": "undo",
@@ -21111,6 +21843,25 @@
       ],
       "file": "video-off.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "volleyball",
+      "displayName": "Volleyball",
+      "category": "sports",
+      "tags": [],
+      "aliases": [
+        "beach-volleyball"
+      ],
+      "keywords": [
+        "volleyball",
+        "beach-volleyball",
+        "sport",
+        "ball",
+        "beach",
+        "team"
+      ],
+      "file": "volleyball.svg",
+      "added": "0.8.0"
     },
     {
       "name": "volume",
