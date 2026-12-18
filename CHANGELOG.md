@@ -15,6 +15,8 @@ All notable changes to the icon set. One version for the whole library, followin
 ### Changed
 
 - New category `sports` with 12 icons. `text` grows from 13 to 25 icons.
+- AI sparkle modifier: a new sparkle with straighter, sharper points, same 5x5 size and spot. Applies to all 25 sparkle and AI modifiers: `alarm-clock-sparkle`, `bell-sparkle`, `calendar-sparkle`, `chat-dictation-ai`, `chat-sparkle`, `clipboard-sparkle`, `clipboard-text-sparkle`, `clock-sparkle`, `credit-card-sparkle`, `database-sparkle`, `edit-ai`, `file-sparkle`, `folder-sparkle`, `frame-sparkle`, `git-branch-sparkle`, `git-merge-sparkle`, `heart-sparkle`, `mail-sparkle`, `paintbrush-sparkle`, `quill-ai`, `receipt-sparkle`, `shield-sparkle-1`, `shield-sparkle-2`, `shopping-bag-sparkle` and `user-sparkle`.
+- `cpu`: new base, a bigger chip body and core with shorter pins.
 
 ### Fixed
 
