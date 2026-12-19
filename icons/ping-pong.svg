@@ -1,7 +1,7 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M16.9 14.77L19.41 17.29C19.675 17.5744 19.8192 17.9505 19.8124 18.3391C19.8055 18.7277 19.6481 19.0984 19.3733 19.3733C19.0984 19.6481 18.7277 19.8055 18.3391 19.8124C17.9505 19.8192 17.5744 19.675 17.29 19.41L14.77 16.9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M17.59 8.6499L8.65002 17.5899" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M14.77 16.9001C13.611 17.641 12.2593 18.0239 10.8839 18.0011C9.50848 17.9783 8.17027 17.5507 7.03642 16.7718C5.90257 15.9929 5.02336 14.8972 4.50859 13.6215C3.99383 12.3459 3.86633 10.9468 4.14204 9.59912" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-<path d="M6.82605 5.38103C8.14025 4.4037 9.75553 3.91812 11.3908 4.00879C13.026 4.09946 14.5777 4.76064 15.7758 5.87727C16.9739 6.9939 17.7426 8.49527 17.948 10.1201C18.1534 11.7449 17.7826 13.3904 16.9 14.77" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-<path d="M8 7.5C8 8.88071 6.88071 10 5.5 10C4.11929 10 3 8.88071 3 7.5C3 6.11929 4.11929 5 5.5 5C6.88071 5 8 6.11929 8 7.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+<path d="M17.892 14.977L20.581 17.677C20.865 17.981 21.019 18.384 21.012 18.801C21.005 19.217 20.836 19.614 20.541 19.909C20.247 20.203 19.85 20.372 19.433 20.379C19.017 20.386 18.614 20.232 18.309 19.948L15.609 17.259" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.633 8.414L9.055 17.993" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.61 17.26C14.368 18.054 12.92 18.464 11.446 18.44C9.972 18.415 8.538 17.957 7.324 17.123C6.109 16.288 5.167 15.114 4.615 13.747C4.064 12.38 3.927 10.881 4.222 9.438" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.102 4.911C8.51 3.864 10.24 3.344 11.992 3.441C13.744 3.538 15.407 4.247 16.691 5.443C17.974 6.64 18.798 8.248 19.018 9.989C19.238 11.73 18.841 13.493 17.895 14.971" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.357 7.186C8.357 8.666 7.158 9.865 5.679 9.865C4.199 9.865 3 8.666 3 7.186C3 5.707 4.199 4.508 5.679 4.508C7.158 4.508 8.357 5.707 8.357 7.186Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

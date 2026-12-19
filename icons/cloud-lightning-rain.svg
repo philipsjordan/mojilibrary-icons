@@ -1,3 +1,5 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10.41 14.6928C9.806 14.6928 9.201 14.6928 8.596 14.6928C6.295 14.6928 4.196 13.3768 3.194 11.3048C2.192 9.2318 2.464 6.7698 3.894 4.9658C5.323 3.1628 7.659 2.3358 9.905 2.8378C12.151 3.3398 13.912 5.0818 14.438 7.3228C15.872 6.4018 17.73 6.4958 19.07 7.5498C20.409 8.6038 20.934 10.3908 20.376 12.0018C20.239 12.3978 20.043 12.7628 19.801 13.0868M16.406 11.6428L13.596 16.1428H18.096L15.286 20.6428M7.591 18.6428L6.396 20.5928M11.691 18.6428L10.496 20.5928" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 15H9C6.699 15 4.6 13.684 3.598 11.612C2.596 9.539 2.868 7.077 4.298 5.273C5.727 3.47 8.063 2.643 10.309 3.145C12.555 3.647 14.316 5.389 14.842 7.63C16.276 6.709 18.134 6.803 19.474 7.857C20.809 8.907 21.334 10.687 20.785 12.293" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.81 11.953L14 16.503H18.5L15.69 20.953" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.992 18.953L6.797 20.903M12.092 18.953L10.897 20.903" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

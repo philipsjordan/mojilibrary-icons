@@ -2,6 +2,6 @@
 <path d="M3 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M11 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M3 12H11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 16.5C16 15.667 16 14.833 16 14C16 12.928 16.5718 11.938 17.5 11.402C18.4282 10.866 19.5718 10.866 20.5 11.402" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="18.5" cy="16.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+<path d="M16 16.5C16 15.667 16 14.833 16 14C16 12.928 16.572 11.938 17.5 11.402C18.428 10.866 19.572 10.866 20.5 11.402" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="18.5" cy="16.5" r="2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

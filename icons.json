@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "releases": {
     "0.1.0": "2026-10-01",
     "0.2.0": "2026-10-03",
@@ -8,7 +8,8 @@
     "0.5.0": "2026-11-08",
     "0.6.0": "2026-11-19",
     "0.7.0": "2026-12-03",
-    "0.8.0": "2026-12-18"
+    "0.8.0": "2026-12-18",
+    "0.8.1": "2026-12-19"
   },
   "icons": [
     {
@@ -1826,6 +1827,44 @@
       "added": "0.1.0"
     },
     {
+      "name": "bell-code",
+      "displayName": "Bell Code",
+      "category": "object",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "bell",
+        "notification",
+        "alert",
+        "alarm",
+        "ring",
+        "code",
+        "developer",
+        "source"
+      ],
+      "file": "bell-code.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "bell-reply",
+      "displayName": "Bell Reply",
+      "category": "object",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "bell",
+        "notification",
+        "alert",
+        "alarm",
+        "ring",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "bell-reply.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "bell-check",
       "displayName": "Bell Check",
       "category": "object",
@@ -2323,6 +2362,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "blur-sparkle",
+      "displayName": "Blur Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-blur",
+        "magic-blur",
+        "blur-ai"
+      ],
+      "keywords": [
+        "blur",
+        "soften",
+        "effect",
+        "focus",
+        "fade",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "blur-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "bold",
       "displayName": "Bold",
       "category": "text",
@@ -2366,6 +2429,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "book-sparkle",
+      "displayName": "Book Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-book",
+        "magic-book"
+      ],
+      "keywords": [
+        "book",
+        "read",
+        "library",
+        "manual",
+        "docs",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "book-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "book-open-1",
       "displayName": "Book Open",
       "category": "object",
@@ -2386,6 +2472,30 @@
       ],
       "file": "book-open-1.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "book-open-sparkle",
+      "displayName": "Book Open Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-book-open",
+        "magic-book-open"
+      ],
+      "keywords": [
+        "book",
+        "open",
+        "read",
+        "reading",
+        "docs",
+        "documentation",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "book-open-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "book-open-2",
@@ -2421,7 +2531,6 @@
       ],
       "aliases": [
         "bookmark-simple",
-        "save",
         "ribbon"
       ],
       "keywords": [
@@ -2561,6 +2670,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "bug-sparkle",
+      "displayName": "Bug Sparkle",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "ai-bug",
+        "magic-bug"
+      ],
+      "keywords": [
+        "bug",
+        "error",
+        "debug",
+        "defect",
+        "insect",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "bug-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "bus",
       "displayName": "Bus",
       "category": "transport",
@@ -2602,6 +2734,29 @@
       "added": "0.4.0"
     },
     {
+      "name": "calculator-sparkle",
+      "displayName": "Calculator Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-calculator",
+        "magic-calculator"
+      ],
+      "keywords": [
+        "calculator",
+        "calculate",
+        "math",
+        "numbers",
+        "sum",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "calculator-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "calendar",
       "displayName": "Calendar",
       "category": "time",
@@ -2619,6 +2774,60 @@
       ],
       "file": "calendar.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "calendar-code",
+      "displayName": "Calendar Code",
+      "category": "time",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "calendar",
+        "date",
+        "schedule",
+        "month",
+        "code",
+        "developer",
+        "source"
+      ],
+      "file": "calendar-code.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "calendar-data",
+      "displayName": "Calendar Data",
+      "category": "time",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "calendar",
+        "date",
+        "schedule",
+        "month",
+        "data",
+        "chart",
+        "stats"
+      ],
+      "file": "calendar-data.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "calendar-reply",
+      "displayName": "Calendar Reply",
+      "category": "time",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "calendar",
+        "date",
+        "schedule",
+        "month",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "calendar-reply.svg",
+      "added": "0.8.1"
     },
     {
       "name": "calendar-2",
@@ -2744,7 +2953,6 @@
       "tags": [],
       "aliases": [
         "cancel-calendar",
-        "calendar-cancel",
         "date-close"
       ],
       "keywords": [
@@ -2944,7 +3152,6 @@
       "tags": [],
       "aliases": [
         "remove-calendar",
-        "calendar-remove",
         "date-minus"
       ],
       "keywords": [
@@ -2962,7 +3169,6 @@
       "tags": [],
       "aliases": [
         "add-calendar",
-        "calendar-add",
         "date-plus"
       ],
       "keywords": [
@@ -3134,6 +3340,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "camera-sparkle",
+      "displayName": "Camera Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-camera",
+        "magic-camera"
+      ],
+      "keywords": [
+        "camera",
+        "photo",
+        "picture",
+        "snapshot",
+        "capture",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "camera-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "camera-off",
       "displayName": "Camera Off",
       "category": "media",
@@ -3141,7 +3370,6 @@
       "aliases": [
         "camera-slash",
         "no-camera",
-        "video-off",
         "camera-disabled",
         "no-photos"
       ],
@@ -3488,7 +3716,9 @@
       "displayName": "Chat Dictation AI",
       "category": "communication",
       "tags": [],
-      "aliases": [],
+      "aliases": [
+        "chat-dictation-sparkle"
+      ],
       "keywords": [
         "chat",
         "dictation",
@@ -4689,7 +4919,6 @@
       "aliases": [
         "round",
         "ring",
-        "dot",
         "shape"
       ],
       "keywords": [
@@ -4728,6 +4957,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "clapperboard-sparkle",
+      "displayName": "Clapperboard Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-clapperboard",
+        "magic-clapperboard"
+      ],
+      "keywords": [
+        "clapperboard",
+        "film",
+        "movie",
+        "video",
+        "cinema",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "clapperboard-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "clipboard",
       "displayName": "Clipboard",
       "category": "file",
@@ -4744,6 +4996,42 @@
       ],
       "file": "clipboard.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "clipboard-forward",
+      "displayName": "Clipboard Forward",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "clipboard",
+        "paste",
+        "copy",
+        "board",
+        "forward",
+        "resend",
+        "next"
+      ],
+      "file": "clipboard-forward.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "clipboard-reply",
+      "displayName": "Clipboard Reply",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "clipboard",
+        "paste",
+        "copy",
+        "board",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "clipboard-reply.svg",
+      "added": "0.8.1"
     },
     {
       "name": "clipboard-attachment",
@@ -6282,6 +6570,40 @@
       "added": "0.1.0"
     },
     {
+      "name": "cloud-share",
+      "displayName": "Cloud Share",
+      "category": "dev",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "cloud",
+        "backup",
+        "sync",
+        "send",
+        "share"
+      ],
+      "file": "cloud-share.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "cloud-transfer",
+      "displayName": "Cloud Transfer",
+      "category": "dev",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "cloud",
+        "backup",
+        "sync",
+        "send",
+        "transfer",
+        "swap",
+        "exchange"
+      ],
+      "file": "cloud-transfer.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "cloud-user",
       "displayName": "Cloud User",
       "category": "dev",
@@ -6389,6 +6711,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "code-sparkle",
+      "displayName": "Code Sparkle",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "ai-code",
+        "magic-code"
+      ],
+      "keywords": [
+        "code",
+        "source",
+        "brackets",
+        "html",
+        "xml",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "code-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "code-2",
       "displayName": "Code",
       "category": "dev",
@@ -6434,6 +6779,30 @@
       ],
       "file": "code-block.svg",
       "added": "0.8.0"
+    },
+    {
+      "name": "code-block-sparkle",
+      "displayName": "Code Block Sparkle",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "ai-code-block",
+        "magic-code-block"
+      ],
+      "keywords": [
+        "code",
+        "block",
+        "code-block",
+        "code-snippet",
+        "pre",
+        "snippet",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "code-block-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "coffee-1",
@@ -6518,6 +6887,30 @@
       ],
       "file": "collage.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "collage-sparkle",
+      "displayName": "Collage Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-collage",
+        "magic-collage",
+        "collage-ai"
+      ],
+      "keywords": [
+        "collage",
+        "layout",
+        "photos",
+        "grid",
+        "images",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "collage-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "collapse-diagonal-arrows-1",
@@ -6626,6 +7019,31 @@
       "added": "0.5.0"
     },
     {
+      "name": "color-swatch-sparkle",
+      "displayName": "Color Swatch Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-color-swatch",
+        "magic-color-swatch",
+        "color-swatch-ai"
+      ],
+      "keywords": [
+        "color",
+        "swatch",
+        "palette",
+        "paint",
+        "samples",
+        "brush",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "color-swatch-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "columns",
       "displayName": "Columns",
       "category": "layout",
@@ -6727,6 +7145,29 @@
       ],
       "file": "component.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "component-sparkle",
+      "displayName": "Component Sparkle",
+      "category": "layout",
+      "tags": [],
+      "aliases": [
+        "ai-component",
+        "magic-component"
+      ],
+      "keywords": [
+        "component",
+        "instance",
+        "design-system",
+        "symbol",
+        "diamonds",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "component-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "contract-down",
@@ -6835,6 +7276,30 @@
       ],
       "file": "contrast.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "contrast-sparkle",
+      "displayName": "Contrast Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-contrast",
+        "magic-contrast",
+        "contrast-ai"
+      ],
+      "keywords": [
+        "contrast",
+        "dark",
+        "light",
+        "adjust",
+        "black white",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "contrast-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "cookie",
@@ -7030,6 +7495,70 @@
       ],
       "file": "credit-card.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "credit-card-attachment",
+      "displayName": "Credit Card Attachment",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "credit-card-paperclip",
+        "attach-credit-card"
+      ],
+      "keywords": [
+        "credit",
+        "card",
+        "payment",
+        "pay",
+        "purchase",
+        "checkout",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "credit-card-attachment.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "credit-card-data",
+      "displayName": "Credit Card Data",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "credit",
+        "card",
+        "payment",
+        "pay",
+        "purchase",
+        "checkout",
+        "data",
+        "chart",
+        "stats"
+      ],
+      "file": "credit-card-data.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "credit-card-transfer",
+      "displayName": "Credit Card Transfer",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "credit",
+        "card",
+        "payment",
+        "pay",
+        "purchase",
+        "checkout",
+        "transfer",
+        "swap",
+        "sync",
+        "exchange"
+      ],
+      "file": "credit-card-transfer.svg",
+      "added": "0.8.1"
     },
     {
       "name": "credit-card-bookmark",
@@ -7496,12 +8025,32 @@
       "added": "0.1.0"
     },
     {
+      "name": "crop-sparkle",
+      "displayName": "Crop Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-crop",
+        "magic-crop",
+        "crop-ai"
+      ],
+      "keywords": [
+        "crop",
+        "trim",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "crop-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "crosshair-1",
       "displayName": "Crosshair 1",
       "category": "action",
       "tags": [],
       "aliases": [
-        "target",
         "aim"
       ],
       "keywords": [
@@ -7520,7 +8069,6 @@
       "category": "action",
       "tags": [],
       "aliases": [
-        "target",
         "aim"
       ],
       "keywords": [
@@ -7588,6 +8136,30 @@
       ],
       "file": "curves.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "curves-sparkle",
+      "displayName": "Curves Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-curves",
+        "magic-curves",
+        "curves-ai"
+      ],
+      "keywords": [
+        "curves",
+        "adjust",
+        "tone",
+        "levels",
+        "image",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "curves-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "cycle-current",
@@ -7668,6 +8240,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "dashboard-sparkle",
+      "displayName": "Dashboard Sparkle",
+      "category": "layout",
+      "tags": [],
+      "aliases": [
+        "ai-dashboard",
+        "magic-dashboard"
+      ],
+      "keywords": [
+        "dashboard",
+        "overview",
+        "widgets",
+        "tiles",
+        "home",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "dashboard-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "dashboard-2",
       "displayName": "Dashboard 2",
       "category": "layout",
@@ -7706,6 +8301,45 @@
       ],
       "file": "database.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "database-code",
+      "displayName": "Database Code",
+      "category": "dev",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "database",
+        "db",
+        "storage",
+        "data",
+        "records",
+        "code",
+        "developer",
+        "source"
+      ],
+      "file": "database-code.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "database-transfer",
+      "displayName": "Database Transfer",
+      "category": "dev",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "database",
+        "db",
+        "storage",
+        "data",
+        "records",
+        "transfer",
+        "swap",
+        "sync",
+        "exchange"
+      ],
+      "file": "database-transfer.svg",
+      "added": "0.8.1"
     },
     {
       "name": "database-check",
@@ -7994,7 +8628,6 @@
       "category": "shape",
       "tags": [],
       "aliases": [
-        "gem",
         "jewel",
         "rhombus"
       ],
@@ -8013,7 +8646,6 @@
       "category": "shape",
       "tags": [],
       "aliases": [
-        "gem",
         "jewel",
         "rhombus"
       ],
@@ -8033,7 +8665,6 @@
       "category": "shape",
       "tags": [],
       "aliases": [
-        "gem",
         "jewel",
         "rhombus"
       ],
@@ -8550,8 +9181,7 @@
       "aliases": [
         "bullet",
         "point",
-        "circle-filled",
-        "disc"
+        "circle-filled"
       ],
       "keywords": [
         "bullet",
@@ -8870,7 +9500,9 @@
       "displayName": "Edit AI",
       "category": "action",
       "tags": [],
-      "aliases": [],
+      "aliases": [
+        "edit-sparkle"
+      ],
       "keywords": [
         "edit",
         "ai",
@@ -9010,6 +9642,30 @@
       "added": "0.6.0"
     },
     {
+      "name": "equalizer-sparkle",
+      "displayName": "Equalizer Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-equalizer",
+        "magic-equalizer",
+        "equalizer-ai"
+      ],
+      "keywords": [
+        "equalizer",
+        "levels",
+        "bars",
+        "audio",
+        "spectrum",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "equalizer-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "eraser",
       "displayName": "Eraser",
       "category": "text",
@@ -9030,6 +9686,30 @@
       ],
       "file": "eraser.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "eraser-sparkle",
+      "displayName": "Eraser Sparkle",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "ai-eraser",
+        "magic-eraser",
+        "eraser-ai"
+      ],
+      "keywords": [
+        "eraser",
+        "erase",
+        "rubber",
+        "clear",
+        "wipe",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "eraser-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "ev-charging",
@@ -9329,8 +10009,7 @@
       "aliases": [
         "view",
         "visible",
-        "show",
-        "watch"
+        "show"
       ],
       "keywords": [
         "view",
@@ -9341,6 +10020,29 @@
       ],
       "file": "eye.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "eye-sparkle",
+      "displayName": "Eye Sparkle",
+      "category": "security",
+      "tags": [],
+      "aliases": [
+        "ai-eye",
+        "magic-eye"
+      ],
+      "keywords": [
+        "eye",
+        "view",
+        "visible",
+        "show",
+        "watch",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "eye-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "eye-dropper",
@@ -9361,6 +10063,31 @@
       ],
       "file": "eye-dropper.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "eye-dropper-sparkle",
+      "displayName": "Eye Dropper Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-eye-dropper",
+        "magic-eye-dropper",
+        "eye-dropper-ai"
+      ],
+      "keywords": [
+        "eye",
+        "dropper",
+        "eye dropper",
+        "pick",
+        "color",
+        "sample",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "eye-dropper-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "eye-off",
@@ -9405,6 +10132,59 @@
       ],
       "file": "file.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "file-forward",
+      "displayName": "File Forward",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "file",
+        "document",
+        "page",
+        "sheet",
+        "forward",
+        "resend",
+        "next"
+      ],
+      "file": "file-forward.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "file-reply",
+      "displayName": "File Reply",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "file",
+        "document",
+        "page",
+        "sheet",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "file-reply.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "file-share",
+      "displayName": "File Share",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "file",
+        "document",
+        "page",
+        "sheet",
+        "share",
+        "send"
+      ],
+      "file": "file-share.svg",
+      "added": "0.8.1"
     },
     {
       "name": "file-attachment",
@@ -10128,6 +10908,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "film-sparkle",
+      "displayName": "Film Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-film",
+        "magic-film"
+      ],
+      "keywords": [
+        "film",
+        "movie",
+        "cinema",
+        "video",
+        "reel",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "film-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "filter",
       "displayName": "Filter",
       "category": "action",
@@ -10139,8 +10942,7 @@
       ],
       "aliases": [
         "funnel",
-        "list-filter",
-        "sliders"
+        "list-filter"
       ],
       "keywords": [
         "narrow-results",
@@ -10151,6 +10953,30 @@
       ],
       "file": "filter.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "filter-sparkle",
+      "displayName": "Filter Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-filter",
+        "magic-filter",
+        "filter-ai"
+      ],
+      "keywords": [
+        "filter",
+        "narrow-results",
+        "refine",
+        "sort",
+        "funnel",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "filter-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "filter-list",
@@ -10370,6 +11196,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "flask-sparkle",
+      "displayName": "Flask Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-flask",
+        "magic-flask"
+      ],
+      "keywords": [
+        "flask",
+        "chemistry",
+        "lab",
+        "experiment",
+        "beta",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "flask-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "flatten",
       "displayName": "Flatten",
       "category": "design",
@@ -10447,6 +11296,24 @@
       ],
       "file": "folder.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "folder-reply",
+      "displayName": "Folder Reply",
+      "category": "file",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "folder",
+        "directory",
+        "files",
+        "container",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "folder-reply.svg",
+      "added": "0.8.1"
     },
     {
       "name": "folder-attachment",
@@ -10709,8 +11576,7 @@
         "transfer"
       ],
       "aliases": [
-        "download-folder",
-        "folder-export"
+        "download-folder"
       ],
       "keywords": [
         "download",
@@ -12182,6 +13048,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "globe-sparkle",
+      "displayName": "Globe Sparkle",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "ai-globe",
+        "magic-globe"
+      ],
+      "keywords": [
+        "globe",
+        "world",
+        "earth",
+        "language",
+        "locale",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "globe-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "golf-ball",
       "displayName": "Golf Ball",
       "category": "sports",
@@ -12219,6 +13108,30 @@
       ],
       "file": "gradient.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "gradient-sparkle",
+      "displayName": "Gradient Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-gradient",
+        "magic-gradient",
+        "gradient-ai"
+      ],
+      "keywords": [
+        "gradient",
+        "fade",
+        "color",
+        "blend",
+        "fill",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "gradient-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "graduation-cap",
@@ -12350,8 +13263,7 @@
         "hashtag",
         "number-sign",
         "pound",
-        "channel",
-        "tag"
+        "channel"
       ],
       "keywords": [
         "hash",
@@ -12517,7 +13429,6 @@
       "category": "media",
       "tags": [],
       "aliases": [
-        "headset",
         "earphones"
       ],
       "keywords": [
@@ -13132,7 +14043,6 @@
       ],
       "aliases": [
         "house",
-        "dashboard",
         "main-screen"
       ],
       "keywords": [
@@ -13146,6 +14056,29 @@
       ],
       "file": "home.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "home-sparkle",
+      "displayName": "Home Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-home",
+        "magic-home"
+      ],
+      "keywords": [
+        "home",
+        "house",
+        "dashboard",
+        "main-screen",
+        "navigation",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "home-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "hourglass",
@@ -13188,6 +14121,30 @@
       ],
       "file": "hue.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "hue-sparkle",
+      "displayName": "Hue Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-hue",
+        "magic-hue",
+        "hue-ai"
+      ],
+      "keywords": [
+        "hue",
+        "color",
+        "wheel",
+        "tint",
+        "shift",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "hue-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "hurricane",
@@ -13366,6 +14323,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "inbox-sparkle",
+      "displayName": "Inbox Sparkle",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "ai-inbox",
+        "magic-inbox"
+      ],
+      "keywords": [
+        "inbox",
+        "email",
+        "mail",
+        "incoming",
+        "received",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "inbox-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "incognito",
       "displayName": "Incognito",
       "category": "security",
@@ -13538,6 +14518,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "kanban-sparkle",
+      "displayName": "Kanban Sparkle",
+      "category": "layout",
+      "tags": [],
+      "aliases": [
+        "ai-kanban",
+        "magic-kanban"
+      ],
+      "keywords": [
+        "kanban",
+        "board",
+        "columns",
+        "tasks",
+        "workflow",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "kanban-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "keyboard",
       "displayName": "Keyboard",
       "category": "device",
@@ -13557,6 +14560,29 @@
       ],
       "file": "keyboard.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "keyboard-sparkle",
+      "displayName": "Keyboard Sparkle",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "ai-keyboard",
+        "magic-keyboard"
+      ],
+      "keywords": [
+        "keyboard",
+        "type",
+        "typing",
+        "keys",
+        "input",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "keyboard-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "keyframe",
@@ -13615,6 +14641,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "lamp-sparkle",
+      "displayName": "Lamp Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-lamp",
+        "magic-lamp"
+      ],
+      "keywords": [
+        "lamp",
+        "desk lamp",
+        "table lamp",
+        "light",
+        "reading",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "lamp-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "laptop",
       "displayName": "Laptop",
       "category": "device",
@@ -13633,6 +14682,29 @@
       ],
       "file": "laptop.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "laptop-sparkle",
+      "displayName": "Laptop Sparkle",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "ai-laptop",
+        "magic-laptop"
+      ],
+      "keywords": [
+        "laptop",
+        "notebook",
+        "computer",
+        "macbook",
+        "portable",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "laptop-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "lasso",
@@ -13655,6 +14727,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "lasso-sparkle",
+      "displayName": "Lasso Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-lasso",
+        "magic-lasso",
+        "lasso-ai"
+      ],
+      "keywords": [
+        "lasso",
+        "select",
+        "free select",
+        "cursor",
+        "region",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "lasso-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "layout-1",
       "displayName": "Layout",
       "category": "layout",
@@ -13663,8 +14759,7 @@
         "layout-template",
         "layout-dashboard",
         "page-layout",
-        "template",
-        "wireframe"
+        "template"
       ],
       "keywords": [
         "layout",
@@ -13682,6 +14777,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "layout-sparkle",
+      "displayName": "Layout Sparkle",
+      "category": "layout",
+      "tags": [],
+      "aliases": [
+        "ai-layout",
+        "magic-layout"
+      ],
+      "keywords": [
+        "layout",
+        "template",
+        "dashboard",
+        "page",
+        "wireframe",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "layout-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "layout-2",
       "displayName": "Layout",
       "category": "layout",
@@ -13690,8 +14808,7 @@
         "layout-template",
         "layout-dashboard",
         "page-layout",
-        "template",
-        "wireframe"
+        "template"
       ],
       "keywords": [
         "layout",
@@ -13897,7 +15014,7 @@
     {
       "name": "list",
       "displayName": "List",
-      "category": "layout",
+      "category": "text",
       "tags": [],
       "aliases": [
         "bulleted-list",
@@ -14028,7 +15145,6 @@
       ],
       "aliases": [
         "sign-in",
-        "enter",
         "authenticate"
       ],
       "keywords": [
@@ -14148,6 +15264,24 @@
       ],
       "file": "mail.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "mail-data",
+      "displayName": "Mail Data",
+      "category": "communication",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "mail",
+        "email",
+        "envelope",
+        "message",
+        "data",
+        "chart",
+        "stats"
+      ],
+      "file": "mail-data.svg",
+      "added": "0.8.1"
     },
     {
       "name": "mail-attachment",
@@ -14761,6 +15895,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "map-sparkle",
+      "displayName": "Map Sparkle",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "ai-map",
+        "magic-map"
+      ],
+      "keywords": [
+        "map",
+        "navigation",
+        "location",
+        "travel",
+        "route",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "map-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "map-pin",
       "displayName": "Map Pin",
       "category": "transport",
@@ -14787,6 +15944,30 @@
       ],
       "file": "map-pin.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "map-pin-sparkle",
+      "displayName": "Map Pin Sparkle",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "ai-map-pin",
+        "magic-map-pin"
+      ],
+      "keywords": [
+        "map",
+        "pin",
+        "location",
+        "marker",
+        "place",
+        "position",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "map-pin-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "map-pin-check",
@@ -14852,6 +16033,30 @@
       ],
       "file": "mask.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "mask-sparkle",
+      "displayName": "Mask Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-mask",
+        "magic-mask",
+        "mask-ai"
+      ],
+      "keywords": [
+        "mask",
+        "clip",
+        "crop",
+        "hide",
+        "layer",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "mask-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "maximize",
@@ -14932,6 +16137,29 @@
       ],
       "file": "megaphone.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "megaphone-sparkle",
+      "displayName": "Megaphone Sparkle",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "ai-megaphone",
+        "magic-megaphone"
+      ],
+      "keywords": [
+        "megaphone",
+        "announce",
+        "broadcast",
+        "shout",
+        "promote",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "megaphone-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "menu",
@@ -15019,6 +16247,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "mic-sparkle",
+      "displayName": "Mic Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-mic",
+        "magic-mic"
+      ],
+      "keywords": [
+        "mic",
+        "microphone",
+        "record",
+        "audio",
+        "voice",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "mic-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "mic-off",
       "displayName": "Mic Off",
       "category": "media",
@@ -15094,7 +16345,6 @@
         "ui-action"
       ],
       "aliases": [
-        "subtract",
         "remove"
       ],
       "keywords": [
@@ -15170,6 +16420,29 @@
       ],
       "file": "monitor-1.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "monitor-sparkle",
+      "displayName": "Monitor Sparkle",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "ai-monitor",
+        "magic-monitor"
+      ],
+      "keywords": [
+        "monitor",
+        "display",
+        "screen",
+        "desktop",
+        "computer",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "monitor-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "monitor-2",
@@ -15363,6 +16636,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "music-sparkle",
+      "displayName": "Music Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-music",
+        "magic-music"
+      ],
+      "keywords": [
+        "music",
+        "song",
+        "audio",
+        "melody",
+        "note",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "music-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "music-note",
       "displayName": "Music Note",
       "category": "media",
@@ -15403,6 +16699,29 @@
       ],
       "file": "navigation.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "navigation-sparkle",
+      "displayName": "Navigation Sparkle",
+      "category": "transport",
+      "tags": [],
+      "aliases": [
+        "ai-navigation",
+        "magic-navigation"
+      ],
+      "keywords": [
+        "navigation",
+        "navigate",
+        "gps",
+        "direction",
+        "location",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "navigation-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "network-chart",
@@ -15446,6 +16765,31 @@
       "added": "0.5.0"
     },
     {
+      "name": "node-select-sparkle",
+      "displayName": "Node Select Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-node-select",
+        "magic-node-select",
+        "node-select-ai"
+      ],
+      "keywords": [
+        "node",
+        "select",
+        "anchor",
+        "vector",
+        "edit",
+        "cursor",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "node-select-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "noodle-bowl",
       "displayName": "Noodle Bowl",
       "category": "food",
@@ -15487,6 +16831,30 @@
       ],
       "file": "opacity.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "opacity-sparkle",
+      "displayName": "Opacity Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-opacity",
+        "magic-opacity",
+        "opacity-ai"
+      ],
+      "keywords": [
+        "opacity",
+        "transparency",
+        "alpha",
+        "checkerboard",
+        "see-through",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "opacity-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "orange",
@@ -15565,6 +16933,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "paint-bucket-sparkle",
+      "displayName": "Paint Bucket Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-paint-bucket",
+        "magic-paint-bucket",
+        "paint-bucket-ai"
+      ],
+      "keywords": [
+        "paint",
+        "bucket",
+        "fill",
+        "color",
+        "flood fill",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "paint-bucket-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "paintbrush",
       "displayName": "Paintbrush",
       "category": "design",
@@ -15624,6 +17016,30 @@
       ],
       "file": "palette.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "palette-sparkle",
+      "displayName": "Palette Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-palette",
+        "magic-palette",
+        "palette-ai"
+      ],
+      "keywords": [
+        "palette",
+        "color",
+        "paint",
+        "artist",
+        "theme",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "palette-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "paperclip-1",
@@ -15770,6 +17186,31 @@
       "added": "0.5.0"
     },
     {
+      "name": "pen-path-sparkle",
+      "displayName": "Pen Path Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-pen-path",
+        "magic-pen-path",
+        "pen-path-ai"
+      ],
+      "keywords": [
+        "pen",
+        "path",
+        "draw",
+        "vector",
+        "cursor",
+        "anchor",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "pen-path-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "pencil-ruler",
       "displayName": "Pencil Ruler",
       "category": "design",
@@ -15831,6 +17272,29 @@
       ],
       "file": "phone.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "phone-sparkle",
+      "displayName": "Phone Sparkle",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "ai-phone",
+        "magic-phone"
+      ],
+      "keywords": [
+        "phone",
+        "call",
+        "telephone",
+        "handset",
+        "contact",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "phone-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "phone-call",
@@ -16321,6 +17785,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "puzzle-sparkle",
+      "displayName": "Puzzle Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-puzzle",
+        "magic-puzzle"
+      ],
+      "keywords": [
+        "puzzle",
+        "jigsaw",
+        "extension",
+        "plugin",
+        "add-on",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "puzzle-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "qr-code",
       "displayName": "QR Code",
       "category": "dev",
@@ -16361,7 +17848,9 @@
       "displayName": "Quill AI",
       "category": "action",
       "tags": [],
-      "aliases": [],
+      "aliases": [
+        "quill-sparkle"
+      ],
       "keywords": [
         "quill",
         "ai",
@@ -16484,6 +17973,43 @@
       ],
       "file": "receipt.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "receipt-data",
+      "displayName": "Receipt Data",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "receipt",
+        "bill",
+        "invoice",
+        "purchase",
+        "total",
+        "data",
+        "chart",
+        "stats"
+      ],
+      "file": "receipt-data.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "receipt-share",
+      "displayName": "Receipt Share",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "receipt",
+        "bill",
+        "invoice",
+        "purchase",
+        "total",
+        "share",
+        "send"
+      ],
+      "file": "receipt-share.svg",
+      "added": "0.8.1"
     },
     {
       "name": "receipt-attachment",
@@ -16882,7 +18408,6 @@
         "arrow-u-up-right",
         "arrow-uturn-right",
         "arrow-forward-up",
-        "corner-up-right",
         "redo-2"
       ],
       "keywords": [
@@ -17208,8 +18733,7 @@
       "aliases": [
         "rows-2",
         "layout-rows",
-        "split-horizontal",
-        "stack"
+        "split-horizontal"
       ],
       "keywords": [
         "rows",
@@ -17252,8 +18776,7 @@
       "category": "object",
       "tags": [],
       "aliases": [
-        "measure",
-        "scale"
+        "measure"
       ],
       "keywords": [
         "ruler",
@@ -17331,6 +18854,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "saturation-sparkle",
+      "displayName": "Saturation Sparkle",
+      "category": "effects",
+      "tags": [],
+      "aliases": [
+        "ai-saturation",
+        "magic-saturation",
+        "saturation-ai"
+      ],
+      "keywords": [
+        "saturation",
+        "color",
+        "intensity",
+        "vibrance",
+        "drop",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "saturation-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "save",
       "displayName": "Save",
       "category": "file",
@@ -17341,7 +18888,6 @@
       ],
       "aliases": [
         "floppy-disk",
-        "store",
         "persist"
       ],
       "keywords": [
@@ -17392,6 +18938,27 @@
       ],
       "file": "scan.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "scan-sparkle",
+      "displayName": "Scan Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-scan",
+        "magic-scan"
+      ],
+      "keywords": [
+        "scan",
+        "viewfinder",
+        "frame",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "scan-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "scan-check",
@@ -17517,6 +19084,27 @@
       "added": "0.1.0"
     },
     {
+      "name": "scan-text-sparkle",
+      "displayName": "Scan Text Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-scan-text",
+        "magic-scan-text"
+      ],
+      "keywords": [
+        "scan",
+        "text",
+        "ocr",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "scan-text-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "scatter-chart",
       "displayName": "Scatter Chart",
       "category": "chart",
@@ -17575,6 +19163,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "screen-cursor-sparkle",
+      "displayName": "Screen Cursor Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-screen-cursor",
+        "magic-screen-cursor"
+      ],
+      "keywords": [
+        "screen",
+        "cursor",
+        "click",
+        "pointer",
+        "select",
+        "interact",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "screen-cursor-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "search",
       "displayName": "Search",
       "category": "action",
@@ -17593,6 +19205,29 @@
       ],
       "file": "search.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "search-sparkle",
+      "displayName": "Search Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-search",
+        "magic-search"
+      ],
+      "keywords": [
+        "search",
+        "find",
+        "magnify",
+        "lookup",
+        "query",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "search-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "search-bar",
@@ -17677,6 +19312,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "server-sparkle",
+      "displayName": "Server Sparkle",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "ai-server",
+        "magic-server"
+      ],
+      "keywords": [
+        "server",
+        "rack",
+        "hosting",
+        "backend",
+        "infrastructure",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "server-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "server-2",
       "displayName": "Server",
       "category": "dev",
@@ -17749,6 +19407,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "settings-sparkle",
+      "displayName": "Settings Sparkle",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "ai-settings",
+        "magic-settings"
+      ],
+      "keywords": [
+        "settings",
+        "gear",
+        "cog",
+        "preferences",
+        "configuration",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "settings-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "share",
       "displayName": "Share",
       "category": "communication",
@@ -17797,6 +19478,47 @@
       ],
       "file": "shield.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "shield-attachment-2",
+      "displayName": "Shield Attachment 2",
+      "category": "security",
+      "tags": [],
+      "aliases": [
+        "shield-paperclip",
+        "attach-shield"
+      ],
+      "keywords": [
+        "shield",
+        "security",
+        "secure",
+        "protect",
+        "protection",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "shield-attachment-2.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "shield-code-2",
+      "displayName": "Shield Code 2",
+      "category": "security",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "shield",
+        "security",
+        "secure",
+        "protect",
+        "protection",
+        "code",
+        "developer",
+        "source"
+      ],
+      "file": "shield-code-2.svg",
+      "added": "0.8.1"
     },
     {
       "name": "shield-check-1",
@@ -18688,6 +20410,45 @@
       "added": "0.1.0"
     },
     {
+      "name": "shopping-bag-data",
+      "displayName": "Shopping Bag Data",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "shopping",
+        "bag",
+        "shopping bag",
+        "store",
+        "buy",
+        "purchase",
+        "data",
+        "chart",
+        "stats"
+      ],
+      "file": "shopping-bag-data.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "shopping-bag-share",
+      "displayName": "Shopping Bag Share",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "shopping",
+        "bag",
+        "shopping bag",
+        "store",
+        "buy",
+        "purchase",
+        "share",
+        "send"
+      ],
+      "file": "shopping-bag-share.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "shopping-cart",
       "displayName": "Shopping Cart",
       "category": "commerce",
@@ -18709,6 +20470,30 @@
       ],
       "file": "shopping-cart.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "shopping-cart-sparkle",
+      "displayName": "Shopping Cart Sparkle",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "ai-shopping-cart",
+        "magic-shopping-cart"
+      ],
+      "keywords": [
+        "shopping",
+        "cart",
+        "buy",
+        "checkout",
+        "purchase",
+        "shop",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "shopping-cart-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "shuffle",
@@ -18968,8 +20753,7 @@
       "category": "device",
       "tags": [],
       "aliases": [
-        "wearable",
-        "watch"
+        "wearable"
       ],
       "keywords": [
         "smart",
@@ -18989,7 +20773,6 @@
       "tags": [],
       "aliases": [
         "mobile",
-        "phone",
         "cellphone",
         "device-mobile",
         "iphone"
@@ -19007,6 +20790,29 @@
       ],
       "file": "smartphone.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "smartphone-sparkle",
+      "displayName": "Smartphone Sparkle",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "ai-smartphone",
+        "magic-smartphone"
+      ],
+      "keywords": [
+        "smartphone",
+        "mobile",
+        "phone",
+        "cell",
+        "device",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "smartphone-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "smile",
@@ -19180,6 +20986,30 @@
       ],
       "file": "sound-wave.svg",
       "added": "0.6.0"
+    },
+    {
+      "name": "sound-wave-sparkle",
+      "displayName": "Sound Wave Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-sound-wave",
+        "magic-sound-wave"
+      ],
+      "keywords": [
+        "sound",
+        "wave",
+        "audio",
+        "waveform",
+        "voice",
+        "bars",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "sound-wave-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "spacing-horizontal",
@@ -19768,6 +21598,29 @@
       "added": "0.1.0"
     },
     {
+      "name": "store-sparkle",
+      "displayName": "Store Sparkle",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "ai-store",
+        "magic-store"
+      ],
+      "keywords": [
+        "store",
+        "shop",
+        "storefront",
+        "retail",
+        "market",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "store-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "strikethrough",
       "displayName": "Strikethrough",
       "category": "text",
@@ -19841,7 +21694,6 @@
       "tags": [],
       "aliases": [
         "light-mode",
-        "brightness",
         "day"
       ],
       "keywords": [
@@ -19925,6 +21777,29 @@
       "added": "0.8.0"
     },
     {
+      "name": "table-sparkle",
+      "displayName": "Table Sparkle",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "ai-table",
+        "magic-table"
+      ],
+      "keywords": [
+        "table",
+        "grid-table",
+        "data-table",
+        "grid",
+        "rows",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "table-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "tablet-1",
       "displayName": "Tablet",
       "category": "device",
@@ -19989,6 +21864,28 @@
       ],
       "file": "tag.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "tag-sparkle",
+      "displayName": "Tag Sparkle",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "ai-tag",
+        "magic-tag"
+      ],
+      "keywords": [
+        "tag",
+        "label",
+        "price-tag",
+        "category",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "tag-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "tag-check",
@@ -20174,6 +22071,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "target-sparkle",
+      "displayName": "Target Sparkle",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ai-target",
+        "magic-target"
+      ],
+      "keywords": [
+        "target",
+        "bullseye",
+        "aim",
+        "goal",
+        "focus",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "target-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "tennis-ball",
       "displayName": "Tennis Ball",
       "category": "sports",
@@ -20230,6 +22150,29 @@
       ],
       "file": "terminal.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "terminal-sparkle",
+      "displayName": "Terminal Sparkle",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "ai-terminal",
+        "magic-terminal"
+      ],
+      "keywords": [
+        "terminal",
+        "console",
+        "shell",
+        "command-line",
+        "prompt",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "terminal-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "terminal-squircle",
@@ -20346,6 +22289,30 @@
       ],
       "file": "theme.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "theme-sparkle",
+      "displayName": "Theme Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-theme",
+        "magic-theme",
+        "theme-ai"
+      ],
+      "keywords": [
+        "theme",
+        "styles",
+        "design system",
+        "tokens",
+        "colors",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "theme-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "thermometer-1",
@@ -20743,7 +22710,6 @@
       "tags": [],
       "aliases": [
         "cup",
-        "award",
         "prize"
       ],
       "keywords": [
@@ -20999,8 +22965,7 @@
         "undo-2",
         "arrow-u-up-left",
         "arrow-uturn-left",
-        "arrow-back-up",
-        "corner-up-left"
+        "arrow-back-up"
       ],
       "keywords": [
         "revert",
@@ -21106,6 +23071,85 @@
       ],
       "file": "user.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "user-attachment",
+      "displayName": "User Attachment",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "user-paperclip",
+        "attach-user"
+      ],
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "avatar",
+        "attachment",
+        "paperclip",
+        "attach"
+      ],
+      "file": "user-attachment.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "user-reply",
+      "displayName": "User Reply",
+      "category": "object",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "avatar",
+        "reply",
+        "respond",
+        "answer"
+      ],
+      "file": "user-reply.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "user-share",
+      "displayName": "User Share",
+      "category": "object",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "avatar",
+        "share",
+        "send"
+      ],
+      "file": "user-share.svg",
+      "added": "0.8.1"
+    },
+    {
+      "name": "user-transfer",
+      "displayName": "User Transfer",
+      "category": "object",
+      "tags": [],
+      "aliases": [],
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "avatar",
+        "transfer",
+        "swap",
+        "sync",
+        "exchange"
+      ],
+      "file": "user-transfer.svg",
+      "added": "0.8.1"
     },
     {
       "name": "user-backward",
@@ -21789,6 +23833,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "vector-sparkle",
+      "displayName": "Vector Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-vector",
+        "magic-vector",
+        "vector-ai"
+      ],
+      "keywords": [
+        "vector",
+        "shape",
+        "bounds",
+        "anchors",
+        "frame",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "vector-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "video",
       "displayName": "Video",
       "category": "media",
@@ -21815,13 +23883,35 @@
       "added": "0.1.0"
     },
     {
+      "name": "video-sparkle",
+      "displayName": "Video Sparkle",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "ai-video",
+        "magic-video"
+      ],
+      "keywords": [
+        "video",
+        "camera",
+        "video camera",
+        "camcorder",
+        "record",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "video-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "video-off",
       "displayName": "Video Off",
       "category": "media",
       "tags": [],
       "aliases": [
         "video-slash",
-        "camera-off",
         "no-video",
         "video-disabled",
         "camera-disabled"
@@ -22004,6 +24094,30 @@
       "added": "0.5.0"
     },
     {
+      "name": "warp-sparkle",
+      "displayName": "Warp Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-warp",
+        "magic-warp",
+        "warp-ai"
+      ],
+      "keywords": [
+        "warp",
+        "distort",
+        "mesh",
+        "bend",
+        "transform",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "warp-sparkle.svg",
+      "added": "0.8.1"
+    },
+    {
       "name": "watch",
       "displayName": "Watch",
       "category": "device",
@@ -22173,6 +24287,30 @@
       ],
       "file": "wireframe.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "wireframe-sparkle",
+      "displayName": "Wireframe Sparkle",
+      "category": "design",
+      "tags": [],
+      "aliases": [
+        "ai-wireframe",
+        "magic-wireframe",
+        "wireframe-ai"
+      ],
+      "keywords": [
+        "wireframe",
+        "placeholder",
+        "mockup",
+        "sketch",
+        "image",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "wireframe-sparkle.svg",
+      "added": "0.8.1"
     },
     {
       "name": "x-circle",

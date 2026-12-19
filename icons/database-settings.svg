@@ -1,9 +1,9 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<ellipse cx="12" cy="6.5" rx="9" ry="3.5" stroke="currentColor" stroke-width="2"/>
+<ellipse cx="12" cy="6.5" rx="9" ry="3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M3 6.5V17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="17.5" cy="16.9" r="1.75" stroke="currentColor" stroke-width="2"/>
-<path d="M19.25 16.9H20.5M15.75 16.9H14.5M18.38 18.42L19 19.5M16.62 18.42L16 19.5M16.62 15.38L16 14.3M18.38 15.38L19 14.3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M21 6.5C21 7.945 21 9.391 21 10.836" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 12C3 13.77 6.379 15.233 10.765 15.467" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 17.5C3 19.433 7.029 21 12 21C12.097 21 12.194 20.999 12.291 20.998" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="17.5" cy="17" r="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5 16.9965H20.5M15.5 16.9965H14.5M18.5 18.7286L19 19.5946M16.5 18.7286L16 19.5946M16.5 15.2644L16 14.3984M18.5 15.2644L19 14.3984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 6.5C21 7.9453 21 9.3906 21 10.8359" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 12C3 13.7702 6.379 15.2333 10.765 15.4673" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 17.5C3 19.4331 7.029 21 12 21C12.097 21 12.194 20.9994 12.291 20.9982" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
