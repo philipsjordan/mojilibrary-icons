@@ -2,5 +2,5 @@
 <rect x="3" y="17" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="17" y="3" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5.5 16C5.5 10 10 5.5 16 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M11.8293 11.3137L18.2937 13.756C18.6123 13.8762 18.6443 14.3143 18.3466 14.4797L15.9606 15.805C15.8953 15.8415 15.8415 15.8953 15.805 15.9606L14.4797 18.3466C14.3143 18.6443 13.8762 18.6123 13.756 18.2937L11.3137 11.8293C11.192 11.507 11.507 11.192 11.8293 11.3137Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.831 11.3158L18.296 13.758C18.614 13.878 18.646 14.316 18.349 14.482L15.963 15.807C15.897 15.844 15.844 15.897 15.807 15.963L14.482 18.349C14.316 18.646 13.878 18.614 13.758 18.296L11.316 11.8313C11.194 11.5092 11.509 11.1941 11.831 11.3158Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

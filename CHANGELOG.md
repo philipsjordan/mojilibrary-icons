@@ -2,6 +2,38 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.8.1 - 2026-12-19
+
+**1206 icons (+98).** The big sweep: 1004 of the 1108 icons are redrawn to the new 1.0 spec, and 98 modifier icons join the set, 69 of them with the AI sparkle. Icon names are unchanged.
+
+### Added (98)
+
+- AI sparkle (69): `blur-sparkle`, `book-open-sparkle`, `book-sparkle`, `bug-sparkle`, `calculator-sparkle`, `camera-sparkle`, `clapperboard-sparkle`, `code-block-sparkle`, `code-sparkle`, `collage-sparkle`, `color-swatch-sparkle`, `component-sparkle`, `contrast-sparkle`, `crop-sparkle`, `curves-sparkle`, `dashboard-sparkle`, `equalizer-sparkle`, `eraser-sparkle`, `eye-dropper-sparkle`, `eye-sparkle`, `film-sparkle`, `filter-sparkle`, `flask-sparkle`, `globe-sparkle`, `gradient-sparkle`, `home-sparkle`, `hue-sparkle`, `inbox-sparkle`, `kanban-sparkle`, `keyboard-sparkle`, `lamp-sparkle`, `laptop-sparkle`, `lasso-sparkle`, `layout-sparkle`, `map-pin-sparkle`, `map-sparkle`, `mask-sparkle`, `megaphone-sparkle`, `mic-sparkle`, `monitor-sparkle`, `music-sparkle`, `navigation-sparkle`, `node-select-sparkle`, `opacity-sparkle`, `paint-bucket-sparkle`, `palette-sparkle`, `pen-path-sparkle`, `phone-sparkle`, `puzzle-sparkle`, `saturation-sparkle`, `scan-sparkle`, `scan-text-sparkle`, `screen-cursor-sparkle`, `search-sparkle`, `server-sparkle`, `settings-sparkle`, `shopping-cart-sparkle`, `smartphone-sparkle`, `sound-wave-sparkle`, `store-sparkle`, `table-sparkle`, `tag-sparkle`, `target-sparkle`, `terminal-sparkle`, `theme-sparkle`, `vector-sparkle`, `video-sparkle`, `warp-sparkle`, `wireframe-sparkle`
+- Attachment (3): `credit-card-attachment`, `shield-attachment-2`, `user-attachment`
+- Transfer (4): `cloud-transfer`, `credit-card-transfer`, `database-transfer`, `user-transfer`
+- Share (5): `cloud-share`, `file-share`, `receipt-share`, `shopping-bag-share`, `user-share`
+- Reply (6): `bell-reply`, `calendar-reply`, `clipboard-reply`, `file-reply`, `folder-reply`, `user-reply`
+- Forward (2): `clipboard-forward`, `file-forward`
+- Code (4): `bell-code`, `calendar-code`, `database-code`, `shield-code-2`
+- Data (5): `calendar-data`, `credit-card-data`, `mail-data`, `receipt-data`, `shopping-bag-data`
+
+### Changed
+
+- 1004 icons redrawn to the 1.0 spec: 2px live strokes with round caps and joins on the 0.5 grid, corner radii taken from each base, size classes (squares fill 20, circles 21, scan frames 20, diamonds and hexagons a little bigger), halfway optical centring, and modifiers cut 4 from the base with live corners. Glyphs that are shared (lock, plus, check, sparkle, user badge) are the same size everywhere.
+- Bigger icons where they looked small: `refresh` and `refresh-2`, the seven `scan` icons, the thirteen `diamond-shape` icons, `hexagon` and the status icons, and `underline`.
+- Redrawn: `snowflake`, `flame`, `bike`, `bot`, `shopping-cart`, `headset` (new microphone), `paint-bucket` and `keyframe` (a half-filled diamond).
+- Dots: the dice pips and the `color-swatch` dot are 3px hole dots, and stand-alone dots (percent, wifi, rss, cast, target, crosshair, focus, album, cctv, door, list bullets, scatter points, snow, drizzle, bowling holes) are now the stroke plus 0.5, so they stay visible at thin strokes. The dots in `i`, `!` and `?` stay as they were.
+- Key modifier: a new diagonal key on all key icons (`user-key`, `credit-card-key`, `folder-key-1`, `folder-key-2`, `file-key`, `shield-key-1`, `shield-key-2`, `chat-key`, `mail-key`).
+- Play: the small play triangle is filled and the same size everywhere (`folder-play`, `play-next`, `replay`, `cycle-current`, `cycle-next`, `cycle-upcoming`).
+- `status-in-progress` and `status-in-review`: bigger inner fills with rounded corners.
+
+### Fixed
+
+- AI modifiers use the `-sparkle` suffix. The three older `-ai` icons (`edit-ai`, `quill-ai`, `chat-dictation-ai`) keep their names, since icon names are locked, and now also answer to `edit-sparkle`, `quill-sparkle` and `chat-dictation-sparkle` in search.
+- `user-question`: the dot sat too close to the question mark. `battery-alert`: the stem now ends clear of the dot.
+- Search: 32 aliases that were also another icon's name are removed, so a search no longer finds two icons for one word.
+- `list` moves to the `text` category, next to `list-ordered` and `list-check`.
+
 ## 0.8.0 - 2026-12-18
 
 **1108 icons (+36).** Sports, attachments and the editor toolbar: 12 icons for each, including a new `sports` category.

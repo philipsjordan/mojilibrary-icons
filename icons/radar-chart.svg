@@ -1,5 +1,5 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12.00006 3.55005L20.94006 10.04505L17.52506 20.55505L6.47506 20.55505L3.06006 10.04505L12.00006 3.55005Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M11.99978 8.25L16.46978 11.498L14.76278 16.752L9.23679 16.752L7.52979 11.498L11.99978 8.25Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12.00006 8.25005L12.00006 3.55005M16.47006 11.49805L20.94006 10.04505M14.76306 16.75205L17.52506 20.55505M9.23706 16.75205L6.47506 20.55505M7.53006 11.49805L3.06006 10.04505" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.002 3.047L20.942 9.542L17.528 19.997H6.477L3.062 9.542L12.002 3.047Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.001 7.75L16.471 10.998L14.764 16.5H9.238L7.531 10.998L12.001 7.75Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.002 7.747V3.047M16.472 10.995L20.942 9.542M14.766 16.497L17.528 19.997M9.24 16.497L6.477 19.997M7.532 10.995L3.062 9.542" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

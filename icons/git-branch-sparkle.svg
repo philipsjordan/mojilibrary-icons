@@ -1,8 +1,8 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="2"/>
-<circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2"/>
-<circle cx="18" cy="6" r="3" stroke="currentColor" stroke-width="2"/>
+<circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="18" cy="6" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M6 9V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M18 9C18 10.657 16.657 12 15 12H9C7.343 12 6 13.343 6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 9C18 10.6569 16.657 12 15 12H9C7.343 12 6 13.3431 6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M18 15.5L18.3 16.5C18.48 17.1 18.9 17.52 19.5 17.7L20.5 18L19.5 18.3C18.9 18.48 18.48 18.9 18.3 19.5L18 20.5L17.7 19.5C17.52 18.9 17.1 18.48 16.5 18.3L15.5 18L16.5 17.7C17.1 17.52 17.52 17.1 17.7 16.5L18 15.5Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

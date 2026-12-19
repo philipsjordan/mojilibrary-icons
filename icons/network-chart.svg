@@ -3,5 +3,5 @@
 <rect x="7" y="3" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="17" y="7" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="13" y="17" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M6 13.50024L8 7.50024M11.5 6.00024L16.5 8.00024M18 11.50024L16 16.50024M12.5 18.00024L7.5 17.00024M10 7.00024L14 17.00024" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.836 13.9967L8.169 6.9967M11.003 5.7969L17.003 8.1969M18.203 10.9967L15.803 16.9967M13.003 18.0969L7.003 16.8969M10.003 6.9969L14.003 16.9969" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
