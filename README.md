@@ -1,22 +1,75 @@
+<p align="center">
+  <a href="https://mojilibrary.com"><img src=".github/assets/banner.png" alt="Moji Library: 1,000+ open-source icons. Free for SVG, React and Vue." width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://mojilibrary.com/icons"><b>Browse the icons</b></a>
+  &nbsp;·&nbsp; <a href="https://mojilibrary.com/changelog">Changelog</a>
+  &nbsp;·&nbsp; <a href="https://github.com/philipsjordan/mojilibrary-icons/issues/new?template=icon-request.yml">Request an icon</a>
+  &nbsp;·&nbsp; <a href="https://github.com/philipsjordan/mojilibrary-icons/issues/new?template=icon-issue.yml">Report a problem</a>
+  &nbsp;·&nbsp; <a href="https://x.com/mojilibrary">X</a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@mojilibrary/react"><img src="https://img.shields.io/npm/v/%40mojilibrary%2Freact?label=react&labelColor=141416&color=d83f21" alt="React package version"></a>
+  <a href="https://www.npmjs.com/package/@mojilibrary/vue"><img src="https://img.shields.io/npm/v/%40mojilibrary%2Fvue?label=vue&labelColor=141416&color=d83f21" alt="Vue package version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-d83f21?labelColor=141416" alt="MIT licence"></a>
+</p>
+
 # Moji icons
 
-An open-source icon set with one cohesive style. The free rounded outline set is MIT licensed.
+An open-source icon set with one cohesive style: rounded outlines on a 24x24 grid with a 2px stroke. Free to use, also in commercial work, under the MIT licence.
 
-> Beta. Browse, customise and copy the icons at [mojilibrary.com](https://mojilibrary.com). The set is still growing.
+> Beta. The set is still growing.
 
-## Use the icons
+## Quick start
 
-- **Copy and paste:** open [mojilibrary.com](https://mojilibrary.com), pick an icon, and copy it as SVG, JSX, React, Vue, Svelte and more. Size, stroke width and colour can be set first.
-- **Download the SVGs:** every icon is a plain file in [`icons/`](icons/): `icons/arrow-up.svg`, 24x24, 2px stroke, `currentColor`, so it takes the text colour of wherever you put it.
-- **React and Vue packages:** `@mojilibrary/react` and `@mojilibrary/vue`, one component per icon, tree-shakeable (one icon in an app is under 1 KB). Works with Vite, Next.js and Nuxt, including server rendering: `npm install @mojilibrary/react` or `npm install @mojilibrary/vue`.
-- **SVG package:** `npm install @mojilibrary/icons` gives you the same SVG files and `icons.json`, without any framework. From version 0.9.0.
+**No code:** open [mojilibrary.com/icons](https://mojilibrary.com/icons), pick an icon and copy it as SVG, JSX, React, Vue, Svelte and more. You can set the size, stroke width and colour first.
+
+**React**
+
+```sh
+npm install @mojilibrary/react
+```
 
 ```jsx
-// React
 import { ArrowUp } from '@mojilibrary/react';
 
 <ArrowUp size={20} strokeWidth={2} title="Up" />
 ```
+
+**Vue**
+
+```sh
+npm install @mojilibrary/vue
+```
+
+```vue
+<script setup>
+import { ArrowUp } from '@mojilibrary/vue';
+</script>
+
+<template>
+  <ArrowUp :size="20" :stroke-width="2" title="Up" />
+</template>
+```
+
+Each icon is its own component, so your app only ships the ones you use (one icon is under 1 KB). They work with Vite, Next.js and Nuxt, including server rendering.
+
+**SVG files, without a framework** (on npm from version 0.9.0)
+
+```sh
+npm install @mojilibrary/icons
+```
+
+```js
+// With a bundler such as Vite, as inline SVG
+import arrowUp from '@mojilibrary/icons/icons/arrow-up.svg?raw';
+
+document.querySelector('#up').innerHTML = arrowUp;
+```
+
+You can also take the files straight from [`icons/`](icons/), for example [`icons/arrow-up.svg`](icons/arrow-up.svg). They use `currentColor`, so an inline icon takes the text colour of wherever you put it.
 
 ```html
 <!-- Any HTML: the SVG inline takes the text colour -->
@@ -45,10 +98,10 @@ Each icon has `added`, the version it first shipped in (a renamed icon keeps the
 
 ## Found a problem, or want an icon?
 
-Open an issue and pick a template:
+- [**Icon issue**](https://github.com/philipsjordan/mojilibrary-icons/issues/new?template=icon-issue.yml): something is wrong with an existing icon
+- [**Icon request**](https://github.com/philipsjordan/mojilibrary-icons/issues/new?template=icon-request.yml): ask for a new icon
 
-- **Icon issue**: something is wrong with an existing icon
-- **Icon request**: ask for a new icon
+Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md). For security problems, see [SECURITY.md](SECURITY.md).
 
 ## Versioning
 
