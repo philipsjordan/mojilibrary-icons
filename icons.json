@@ -1,5 +1,5 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "releases": {
     "0.1.0": "2026-10-01",
     "0.2.0": "2026-10-03",
@@ -9,7 +9,8 @@
     "0.6.0": "2026-11-19",
     "0.7.0": "2026-12-03",
     "0.8.0": "2026-12-18",
-    "0.8.1": "2026-12-19"
+    "0.8.1": "2026-12-19",
+    "0.8.2": "2026-12-25"
   },
   "icons": [
     {
@@ -2407,6 +2408,30 @@
       "added": "0.8.0"
     },
     {
+      "name": "bolt",
+      "displayName": "Bolt",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "lightning",
+        "lightning-bolt",
+        "zap"
+      ],
+      "keywords": [
+        "bolt",
+        "lightning",
+        "electricity",
+        "energy",
+        "power",
+        "charge",
+        "charging",
+        "fast",
+        "flash"
+      ],
+      "file": "bolt.svg",
+      "added": "0.8.2"
+    },
+    {
       "name": "book",
       "displayName": "Book",
       "category": "object",
@@ -3410,6 +3435,26 @@
       ],
       "file": "candle-chart.svg",
       "added": "0.6.0"
+    },
+    {
+      "name": "candy-cane",
+      "displayName": "Candy Cane",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "peppermint-stick"
+      ],
+      "keywords": [
+        "candy cane",
+        "christmas",
+        "xmas",
+        "holiday",
+        "sweet",
+        "peppermint",
+        "winter"
+      ],
+      "file": "candy-cane.svg",
+      "added": "0.8.2"
     },
     {
       "name": "car",
@@ -4910,6 +4955,48 @@
       ],
       "file": "chevrons-up.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "christmas-bell",
+      "displayName": "Christmas Bell",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "jingle-bell",
+        "xmas-bell"
+      ],
+      "keywords": [
+        "bell",
+        "christmas",
+        "xmas",
+        "jingle",
+        "ring",
+        "holiday",
+        "decoration"
+      ],
+      "file": "christmas-bell.svg",
+      "added": "0.8.2"
+    },
+    {
+      "name": "christmas-stocking",
+      "displayName": "Christmas Stocking",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "stocking",
+        "christmas-sock"
+      ],
+      "keywords": [
+        "stocking",
+        "sock",
+        "christmas",
+        "xmas",
+        "santa",
+        "holiday",
+        "present"
+      ],
+      "file": "christmas-stocking.svg",
+      "added": "0.8.2"
     },
     {
       "name": "circle",
@@ -13090,6 +13177,29 @@
       "added": "0.8.0"
     },
     {
+      "name": "gpu",
+      "displayName": "GPU",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "graphics-card",
+        "video-card"
+      ],
+      "keywords": [
+        "gpu",
+        "graphics",
+        "video",
+        "card",
+        "hardware",
+        "gaming",
+        "render",
+        "compute",
+        "ai"
+      ],
+      "file": "gpu.svg",
+      "added": "0.8.2"
+    },
+    {
       "name": "gradient",
       "displayName": "Gradient",
       "category": "effects",
@@ -13211,6 +13321,26 @@
       ],
       "file": "grid-plus.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "hammer",
+      "displayName": "Hammer",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "mallet"
+      ],
+      "keywords": [
+        "hammer",
+        "tool",
+        "build",
+        "construction",
+        "repair",
+        "fix",
+        "developer tools"
+      ],
+      "file": "hammer.svg",
+      "added": "0.8.2"
     },
     {
       "name": "hard-drive-1",
@@ -16879,6 +17009,49 @@
       "added": "0.7.0"
     },
     {
+      "name": "ornament-stripes",
+      "displayName": "Ornament Stripes",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "bauble",
+        "christmas-ball"
+      ],
+      "keywords": [
+        "ornament",
+        "bauble",
+        "christmas",
+        "xmas",
+        "tree",
+        "holiday",
+        "decoration",
+        "stripes"
+      ],
+      "file": "ornament-stripes.svg",
+      "added": "0.8.2"
+    },
+    {
+      "name": "ornament-zigzag",
+      "displayName": "Ornament Zigzag",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "bauble-zigzag"
+      ],
+      "keywords": [
+        "ornament",
+        "bauble",
+        "christmas",
+        "xmas",
+        "tree",
+        "holiday",
+        "decoration",
+        "zigzag"
+      ],
+      "file": "ornament-zigzag.svg",
+      "added": "0.8.2"
+    },
+    {
       "name": "package",
       "displayName": "Package",
       "category": "object",
@@ -17632,6 +17805,28 @@
       "added": "0.6.0"
     },
     {
+      "name": "plug",
+      "displayName": "Plug",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "power-plug",
+        "electric-plug"
+      ],
+      "keywords": [
+        "plug",
+        "power",
+        "electricity",
+        "charge",
+        "cable",
+        "connect",
+        "plugin",
+        "integration"
+      ],
+      "file": "plug.svg",
+      "added": "0.8.2"
+    },
+    {
       "name": "plus",
       "displayName": "Plus",
       "category": "action",
@@ -17953,6 +18148,28 @@
       ],
       "file": "rainbow.svg",
       "added": "0.7.0"
+    },
+    {
+      "name": "ram-stick",
+      "displayName": "RAM Stick",
+      "category": "device",
+      "tags": [],
+      "aliases": [
+        "ram",
+        "memory",
+        "memory-stick"
+      ],
+      "keywords": [
+        "ram",
+        "memory",
+        "module",
+        "dimm",
+        "hardware",
+        "computer",
+        "upgrade"
+      ],
+      "file": "ram-stick.svg",
+      "added": "0.8.2"
     },
     {
       "name": "receipt",
@@ -18554,6 +18771,29 @@
       ],
       "file": "reviews.svg",
       "added": "0.4.0"
+    },
+    {
+      "name": "ribbon-bow",
+      "displayName": "Ribbon Bow",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "bow",
+        "gift-bow",
+        "hair-bow"
+      ],
+      "keywords": [
+        "bow",
+        "ribbon",
+        "gift",
+        "present",
+        "christmas",
+        "xmas",
+        "holiday",
+        "decoration"
+      ],
+      "file": "ribbon-bow.svg",
+      "added": "0.8.2"
     },
     {
       "name": "road",
@@ -22998,6 +23238,28 @@
       ],
       "file": "union.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "unlink",
+      "displayName": "Unlink",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "broken-link",
+        "link-broken",
+        "remove-link"
+      ],
+      "keywords": [
+        "unlink",
+        "broken link",
+        "disconnect",
+        "detach",
+        "url",
+        "chain",
+        "remove"
+      ],
+      "file": "unlink.svg",
+      "added": "0.8.2"
     },
     {
       "name": "unlock",
