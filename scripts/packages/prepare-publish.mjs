@@ -21,7 +21,7 @@ function main() {
   const tagIndex = process.argv.indexOf('--tag');
   const tag = tagIndex > -1 ? process.argv[tagIndex + 1] : undefined;
   const { version } = JSON.parse(fs.readFileSync(path.join(root, 'icons.json'), 'utf8'));
-  for (const name of ['react', 'vue']) {
+  for (const name of ['react', 'vue', 'icons']) {
     const file = path.join(root, 'packages', name, 'package.json');
     const next = publishable(JSON.parse(fs.readFileSync(file, 'utf8')), version, tag);
     fs.writeFileSync(file, JSON.stringify(next, null, 2) + '\n');

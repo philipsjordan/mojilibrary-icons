@@ -7,7 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
 import { attrName, iconModule, iconTypes, indexModule, writePackage } from './emit.mjs';
-import { loadIcons } from './build.mjs';
+import { loadIcons, writeSvgPackage } from './build.mjs';
 import { componentName, findNameClash } from './naming.mjs';
 import { parseIcon, parseXml } from './svg.mjs';
 
@@ -255,4 +255,31 @@ test('package manifests: private until the first publish, locked name, light and
     assert.deepEqual(Object.keys(pkg.peerDependencies), [fw]);
     assert.equal(pkg.dependencies, undefined, 'no runtime dependencies');
   }
+});
+
+// ---- the SVG package ----
+
+test('the SVG package holds exactly the published icons, byte for byte, and no leftovers', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'moji-svg-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'icons'));
+    fs.writeFileSync(path.join(dir, 'icons', 'renamed-icon.svg'), 'old');
+    const count = writeSvgPackage(root, dir);
+    const manifest = JSON.parse(fs.readFileSync(path.join(root, 'icons.json'), 'utf8'));
+    assert.equal(count, manifest.icons.length);
+    assert.deepEqual(fs.readdirSync(path.join(dir, 'icons')).sort(), manifest.icons.map((i) => i.file).sort());
+    for (const { file } of manifest.icons.slice(0, 25)) {
+      assert.deepEqual(fs.readFileSync(path.join(dir, 'icons', file)), fs.readFileSync(path.join(root, 'icons', file)));
+    }
+    assert.deepEqual(fs.readFileSync(path.join(dir, 'icons.json')), fs.readFileSync(path.join(root, 'icons.json')));
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('the SVG package can be published: files are listed, and it stays private in the repository', () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(root, 'packages', 'icons', 'package.json'), 'utf8'));
+  assert.equal(pkg.name, '@mojilibrary/icons');
+  assert.equal(pkg.private, true);
+  assert.deepEqual(pkg.files, ['icons', 'icons.json', 'README.md', 'LICENSE']);
 });

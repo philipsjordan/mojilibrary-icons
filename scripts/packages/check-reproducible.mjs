@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the React and Vue packages twice and fails if any file differs (ICN-159, "Package quality checklist" item 1).
+// Builds the packages twice and fails if any file differs (ICN-159, "Package quality checklist" item 1).
 // The same icons must always give byte-identical output: no timestamps, stable ordering.
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const dists = ['packages/react/dist', 'packages/vue/dist'];
+const dists = ['packages/react/dist', 'packages/vue/dist', 'packages/icons/icons'];
 
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
