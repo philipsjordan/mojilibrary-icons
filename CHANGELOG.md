@@ -2,6 +2,15 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.8.2 - 2026-12-25
+
+**1218 icons (+12).** Requests and Christmas: six icons people asked for, and six for the holidays.
+
+### Added (12)
+
+- Requests (6): `gpu`, `ram-stick`, `plug`, `hammer`, `unlink`, `bolt`
+- Christmas (6): `candy-cane`, `ribbon-bow`, `ornament-stripes`, `ornament-zigzag`, `christmas-stocking`, `christmas-bell`
+
 ## 0.8.1 - 2026-12-19
 
 **1206 icons (+98).** The big sweep: 1004 of the 1108 icons are redrawn to the new 1.0 spec, and 98 modifier icons join the set, 69 of them with the AI sparkle. Icon names are unchanged.
