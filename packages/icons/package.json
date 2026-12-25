@@ -1,0 +1,36 @@
+{
+  "name": "@mojilibrary/icons",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Moji icons as plain SVG files, with an index of names, categories and search words.",
+  "license": "MIT",
+  "author": "Jordan Philips",
+  "homepage": "https://mojilibrary.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/philipsjordan/mojilibrary-icons.git",
+    "directory": "packages/icons"
+  },
+  "bugs": {
+    "url": "https://github.com/philipsjordan/mojilibrary-icons/issues"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "svg-icons",
+    "outline-icons",
+    "mojilibrary"
+  ],
+  "sideEffects": false,
+  "exports": {
+    "./icons/*": "./icons/*",
+    "./icons.json": "./icons.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icons",
+    "icons.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

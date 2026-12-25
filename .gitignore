@@ -4,4 +4,6 @@ dist/
 .env
 .env.*
 packages/*/LICENSE
+packages/icons/icons/
+packages/icons/icons.json
 .test-out/

@@ -1,6 +1,6 @@
 name: Publish packages
 
-# Publishes @mojilibrary/react and @mojilibrary/vue to npm (ICN-159).
+# Publishes @mojilibrary/react, @mojilibrary/vue and @mojilibrary/icons to npm (ICN-159).
 # - Manual run (Actions tab, "Run workflow"): a dry run by default, nothing is published.
 # - A published GitHub release publishes for real, but ONLY when the repository variable PUBLISH_PACKAGES is "true"
 #   (Settings, Secrets and variables, Actions, Variables). It stays off until the icon names are locked.
@@ -62,6 +62,6 @@ jobs:
         run: |
           flags="--access public --provenance"
           if [ "$DRY" = "true" ]; then flags="$flags --dry-run"; fi
-          for p in react vue; do
+          for p in react vue icons; do
             (cd packages/$p && npm publish $flags)
           done
