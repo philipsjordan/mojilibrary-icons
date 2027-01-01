@@ -2,6 +2,20 @@
 
 All notable changes to the icon set. One version for the whole library, following semver (see the README): major for breaking changes, minor for new icons, patch for fixes.
 
+## 0.9.0 - 2027-01-01
+
+**1254 icons (+36).** Links, keys and space: 12 icons for each, including a new `space` category. The plain SVG files are now on npm too, as `@mojilibrary/icons`.
+
+### Added (36)
+
+- Link (12): `folder-link`, `file-link`, `clipboard-link`, `mail-link`, `chat-link`, `calendar-link`, `receipt-link`, `credit-card-link`, `user-link`, `cloud-link`, `database-link`, `shopping-bag-link`
+- Keys and controls (12): `command`, `option`, `shift`, `control`, `caps-lock`, `backspace`, `tab-key`, `space-key`, `eject`, `zoom-in`, `zoom-out`, `text-cursor`
+- Space and science (12): `planet`, `ufo`, `atom`, `orbit`, `planet-sparkle`, `planet-pin`, `planet-search`, `planet-plus`, `planet-lock`, `planet-edit`, `planet-off`, `alien`
+
+### Packages
+
+- New: `@mojilibrary/icons`, every icon as a plain SVG file, for projects without React or Vue.
+
 ## 0.8.2 - 2026-12-25
 
 **1218 icons (+12).** Requests and Christmas: six icons people asked for, and six for the holidays.

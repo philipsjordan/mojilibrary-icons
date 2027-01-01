@@ -1,5 +1,5 @@
 {
-  "version": "0.8.2",
+  "version": "0.9.0",
   "releases": {
     "0.1.0": "2026-10-01",
     "0.2.0": "2026-10-03",
@@ -10,7 +10,8 @@
     "0.7.0": "2026-12-03",
     "0.8.0": "2026-12-18",
     "0.8.1": "2026-12-19",
-    "0.8.2": "2026-12-25"
+    "0.8.2": "2026-12-25",
+    "0.9.0": "2027-01-01"
   },
   "icons": [
     {
@@ -222,6 +223,28 @@
       ],
       "file": "alert-triangle.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "alien",
+      "displayName": "Alien",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "extraterrestrial",
+        "martian"
+      ],
+      "keywords": [
+        "alien",
+        "extraterrestrial",
+        "space",
+        "ufo",
+        "sci-fi",
+        "martian",
+        "monster",
+        "face"
+      ],
+      "file": "alien.svg",
+      "added": "0.9.0"
     },
     {
       "name": "align-bottom",
@@ -1463,6 +1486,30 @@
       "added": "0.1.0"
     },
     {
+      "name": "atom",
+      "displayName": "Atom",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "electron",
+        "nucleus"
+      ],
+      "keywords": [
+        "atom",
+        "science",
+        "physics",
+        "chemistry",
+        "electron",
+        "nucleus",
+        "molecule",
+        "nuclear",
+        "react",
+        "research"
+      ],
+      "file": "atom.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "award",
       "displayName": "Award",
       "category": "object",
@@ -1484,6 +1531,31 @@
       ],
       "file": "award.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "backspace",
+      "displayName": "Backspace",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "backspace-key",
+        "delete-key",
+        "delete-left"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "backspace",
+        "delete",
+        "erase",
+        "remove",
+        "clear",
+        "undo typing"
+      ],
+      "file": "backspace.svg",
+      "added": "0.9.0"
     },
     {
       "name": "banana",
@@ -2837,6 +2909,31 @@
       "added": "0.8.1"
     },
     {
+      "name": "calendar-link",
+      "displayName": "Calendar Link",
+      "category": "time",
+      "tags": [],
+      "aliases": [
+        "booking-link",
+        "event-link"
+      ],
+      "keywords": [
+        "calendar",
+        "date",
+        "schedule",
+        "month",
+        "booking",
+        "meeting link",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "calendar-link.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "calendar-reply",
       "displayName": "Calendar Reply",
       "category": "time",
@@ -3457,6 +3554,29 @@
       "added": "0.8.2"
     },
     {
+      "name": "caps-lock",
+      "displayName": "Caps Lock",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "capslock",
+        "caps-lock-key"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "caps",
+        "caps lock",
+        "uppercase",
+        "capital",
+        "all caps"
+      ],
+      "file": "caps-lock.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "car",
       "displayName": "Car",
       "category": "transport",
@@ -3938,6 +4058,30 @@
       ],
       "file": "chat-key.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "chat-link",
+      "displayName": "Chat Link",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "message-link",
+        "linked-chat"
+      ],
+      "keywords": [
+        "chat",
+        "message",
+        "bubble",
+        "comment",
+        "conversation",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "chat-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "chat-lock",
@@ -5101,6 +5245,29 @@
       ],
       "file": "clipboard-forward.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "clipboard-link",
+      "displayName": "Clipboard Link",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "copy-link",
+        "paste-link"
+      ],
+      "keywords": [
+        "clipboard",
+        "copy",
+        "paste",
+        "board",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "clipboard-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "clipboard-reply",
@@ -6395,6 +6562,29 @@
       "added": "0.7.0"
     },
     {
+      "name": "cloud-link",
+      "displayName": "Cloud Link",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "linked-cloud"
+      ],
+      "keywords": [
+        "cloud",
+        "storage",
+        "backup",
+        "sync",
+        "hosting",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "cloud-link.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "cloud-lock",
       "displayName": "Cloud Lock",
       "category": "dev",
@@ -7157,6 +7347,31 @@
       "added": "0.1.0"
     },
     {
+      "name": "command",
+      "displayName": "Command",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "cmd",
+        "command-key"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "command",
+        "cmd",
+        "mac",
+        "macos",
+        "apple",
+        "meta",
+        "looped square"
+      ],
+      "file": "command.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "compass",
       "displayName": "Drawing Compass",
       "category": "design",
@@ -7387,6 +7602,29 @@
       ],
       "file": "contrast-sparkle.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "control",
+      "displayName": "Control",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "ctrl",
+        "control-key",
+        "ctrl-key"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "control",
+        "ctrl",
+        "mac",
+        "windows"
+      ],
+      "file": "control.svg",
+      "added": "0.9.0"
     },
     {
       "name": "cookie",
@@ -7625,6 +7863,30 @@
       ],
       "file": "credit-card-data.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "credit-card-link",
+      "displayName": "Credit Card Link",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "payment-link",
+        "linked-card"
+      ],
+      "keywords": [
+        "credit",
+        "card",
+        "payment",
+        "pay",
+        "checkout",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "credit-card-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "credit-card-transfer",
@@ -8407,6 +8669,31 @@
       ],
       "file": "database-code.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "database-link",
+      "displayName": "Database Link",
+      "category": "dev",
+      "tags": [],
+      "aliases": [
+        "linked-database",
+        "database-connection"
+      ],
+      "keywords": [
+        "database",
+        "db",
+        "storage",
+        "data",
+        "records",
+        "connection",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "database-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "database-transfer",
@@ -9685,6 +9972,29 @@
       "added": "0.2.0"
     },
     {
+      "name": "eject",
+      "displayName": "Eject",
+      "category": "media",
+      "tags": [],
+      "aliases": [
+        "eject-key"
+      ],
+      "keywords": [
+        "eject",
+        "unmount",
+        "remove",
+        "disk",
+        "disc",
+        "drive",
+        "usb",
+        "key",
+        "keyboard",
+        "player"
+      ],
+      "file": "eject.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "enter",
       "displayName": "Enter",
       "category": "action",
@@ -10237,6 +10547,31 @@
       ],
       "file": "file-forward.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "file-link",
+      "displayName": "File Link",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "linked-file",
+        "file-shortcut"
+      ],
+      "keywords": [
+        "file",
+        "document",
+        "page",
+        "sheet",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link",
+        "symlink",
+        "shortcut"
+      ],
+      "file": "file-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "file-reply",
@@ -11383,6 +11718,30 @@
       ],
       "file": "folder.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "folder-link",
+      "displayName": "Folder Link",
+      "category": "file",
+      "tags": [],
+      "aliases": [
+        "linked-folder",
+        "folder-shortcut"
+      ],
+      "keywords": [
+        "folder",
+        "directory",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link",
+        "symlink",
+        "shortcut",
+        "alias"
+      ],
+      "file": "folder-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "folder-reply",
@@ -15678,6 +16037,31 @@
       "added": "0.2.0"
     },
     {
+      "name": "mail-link",
+      "displayName": "Mail Link",
+      "category": "communication",
+      "tags": [],
+      "aliases": [
+        "email-link",
+        "magic-link"
+      ],
+      "keywords": [
+        "mail",
+        "email",
+        "envelope",
+        "message",
+        "login link",
+        "invite",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "mail-link.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "mail-lock",
       "displayName": "Mail Lock",
       "category": "communication",
@@ -16987,6 +17371,29 @@
       "added": "0.8.1"
     },
     {
+      "name": "option",
+      "displayName": "Option",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "alt",
+        "option-key",
+        "alt-key"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "option",
+        "alt",
+        "mac",
+        "macos"
+      ],
+      "file": "option.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "orange",
       "displayName": "Orange",
       "category": "food",
@@ -17007,6 +17414,28 @@
       ],
       "file": "orange.svg",
       "added": "0.7.0"
+    },
+    {
+      "name": "orbit",
+      "displayName": "Orbit",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "solar-system",
+        "satellites"
+      ],
+      "keywords": [
+        "orbit",
+        "space",
+        "solar system",
+        "satellite",
+        "planet",
+        "rotation",
+        "astronomy",
+        "science"
+      ],
+      "file": "orbit.svg",
+      "added": "0.9.0"
     },
     {
       "name": "ornament-stripes",
@@ -17683,6 +18112,187 @@
       "added": "0.1.0"
     },
     {
+      "name": "planet",
+      "displayName": "Planet",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "saturn",
+        "ringed-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "ring",
+        "orbit",
+        "world",
+        "science",
+        "universe",
+        "galaxy"
+      ],
+      "file": "planet.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-edit",
+      "displayName": "Planet Edit",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "edit-planet",
+        "rename-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "edit",
+        "pencil",
+        "rename",
+        "modify"
+      ],
+      "file": "planet-edit.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-lock",
+      "displayName": "Planet Lock",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "locked-planet",
+        "private-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "lock",
+        "locked",
+        "private",
+        "secure"
+      ],
+      "file": "planet-lock.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-off",
+      "displayName": "Planet Off",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "planet-slash",
+        "no-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "off",
+        "slash",
+        "disabled",
+        "hidden",
+        "offline"
+      ],
+      "file": "planet-off.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-pin",
+      "displayName": "Planet Pin",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "planet-location",
+        "planet-marker"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "pin",
+        "location",
+        "marker",
+        "place",
+        "destination"
+      ],
+      "file": "planet-pin.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-plus",
+      "displayName": "Planet Plus",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "add-planet",
+        "new-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "add",
+        "new",
+        "create",
+        "plus"
+      ],
+      "file": "planet-plus.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-search",
+      "displayName": "Planet Search",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "find-planet",
+        "explore-space"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "search",
+        "find",
+        "explore",
+        "discover",
+        "magnifying glass"
+      ],
+      "file": "planet-search.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "planet-sparkle",
+      "displayName": "Planet Sparkle",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "ai-planet",
+        "magic-planet"
+      ],
+      "keywords": [
+        "planet",
+        "space",
+        "saturn",
+        "astronomy",
+        "ai",
+        "sparkle",
+        "magic",
+        "generate"
+      ],
+      "file": "planet-sparkle.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "play",
       "displayName": "Play",
       "category": "media",
@@ -18209,6 +18819,29 @@
       ],
       "file": "receipt-data.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "receipt-link",
+      "displayName": "Receipt Link",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "invoice-link",
+        "linked-receipt"
+      ],
+      "keywords": [
+        "receipt",
+        "bill",
+        "invoice",
+        "purchase",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "receipt-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "receipt-share",
@@ -20336,6 +20969,28 @@
       "added": "0.2.0"
     },
     {
+      "name": "shift",
+      "displayName": "Shift",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "shift-key"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "shift",
+        "uppercase",
+        "capital",
+        "mac",
+        "windows"
+      ],
+      "file": "shift.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "shopping-bag-1",
       "displayName": "Shopping Bag",
       "category": "commerce",
@@ -20463,6 +21118,31 @@
       ],
       "file": "shopping-bag-info.svg",
       "added": "0.2.0"
+    },
+    {
+      "name": "shopping-bag-link",
+      "displayName": "Shopping Bag Link",
+      "category": "commerce",
+      "tags": [],
+      "aliases": [
+        "product-link",
+        "shop-link"
+      ],
+      "keywords": [
+        "shopping",
+        "bag",
+        "shopping bag",
+        "store",
+        "buy",
+        "product",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "shopping-bag-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "shopping-bag-lock",
@@ -21252,6 +21932,28 @@
       "added": "0.8.1"
     },
     {
+      "name": "space-key",
+      "displayName": "Space Key",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "space",
+        "spacebar",
+        "space-bar"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "space",
+        "spacebar",
+        "blank"
+      ],
+      "file": "space-key.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "spacing-horizontal",
       "displayName": "Spacing Horizontal",
       "category": "layout",
@@ -21996,6 +22698,28 @@
       "added": "0.7.0"
     },
     {
+      "name": "tab-key",
+      "displayName": "Tab Key",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "tab",
+        "keyboard-tab"
+      ],
+      "keywords": [
+        "key",
+        "keyboard",
+        "shortcut",
+        "hotkey",
+        "tab",
+        "indent",
+        "next field",
+        "focus"
+      ],
+      "file": "tab-key.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "table",
       "displayName": "Table",
       "category": "text",
@@ -22509,6 +23233,30 @@
       ],
       "file": "text-align-right.svg",
       "added": "0.1.0"
+    },
+    {
+      "name": "text-cursor",
+      "displayName": "Text Cursor",
+      "category": "text",
+      "tags": [],
+      "aliases": [
+        "i-beam",
+        "ibeam",
+        "caret"
+      ],
+      "keywords": [
+        "text",
+        "cursor",
+        "i-beam",
+        "caret",
+        "insert",
+        "type",
+        "typing",
+        "select text",
+        "edit"
+      ],
+      "file": "text-cursor.svg",
+      "added": "0.9.0"
     },
     {
       "name": "theme",
@@ -23154,6 +23902,29 @@
       "added": "0.8.0"
     },
     {
+      "name": "ufo",
+      "displayName": "UFO",
+      "category": "space",
+      "tags": [],
+      "aliases": [
+        "flying-saucer",
+        "spaceship",
+        "alien-ship"
+      ],
+      "keywords": [
+        "ufo",
+        "flying saucer",
+        "spaceship",
+        "spacecraft",
+        "alien",
+        "abduction",
+        "space",
+        "sci-fi"
+      ],
+      "file": "ufo.svg",
+      "added": "0.9.0"
+    },
+    {
       "name": "umbrella",
       "displayName": "Umbrella",
       "category": "weather",
@@ -23355,6 +24126,31 @@
       ],
       "file": "user-attachment.svg",
       "added": "0.8.1"
+    },
+    {
+      "name": "user-link",
+      "displayName": "User Link",
+      "category": "object",
+      "tags": [],
+      "aliases": [
+        "profile-link",
+        "linked-account"
+      ],
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "avatar",
+        "invite link",
+        "link",
+        "url",
+        "connect",
+        "connected",
+        "share link"
+      ],
+      "file": "user-link.svg",
+      "added": "0.9.0"
     },
     {
       "name": "user-reply",
@@ -24664,6 +25460,52 @@
       ],
       "file": "zoom-fit.svg",
       "added": "0.5.0"
+    },
+    {
+      "name": "zoom-in",
+      "displayName": "Zoom In",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "magnify-plus",
+        "search-plus"
+      ],
+      "keywords": [
+        "zoom",
+        "zoom in",
+        "magnify",
+        "magnifier",
+        "magnifying glass",
+        "enlarge",
+        "bigger",
+        "scale up",
+        "plus"
+      ],
+      "file": "zoom-in.svg",
+      "added": "0.9.0"
+    },
+    {
+      "name": "zoom-out",
+      "displayName": "Zoom Out",
+      "category": "action",
+      "tags": [],
+      "aliases": [
+        "magnify-minus",
+        "search-minus"
+      ],
+      "keywords": [
+        "zoom",
+        "zoom out",
+        "magnify",
+        "magnifier",
+        "magnifying glass",
+        "shrink",
+        "smaller",
+        "scale down",
+        "minus"
+      ],
+      "file": "zoom-out.svg",
+      "added": "0.9.0"
     }
   ]
 }
