@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@mojilibrary/react"><img src="https://img.shields.io/npm/v/%40mojilibrary%2Freact?label=react&labelColor=141416&color=d83f21" alt="React package version"></a>
   <a href="https://www.npmjs.com/package/@mojilibrary/vue"><img src="https://img.shields.io/npm/v/%40mojilibrary%2Fvue?label=vue&labelColor=141416&color=d83f21" alt="Vue package version"></a>
+  <a href="https://www.npmjs.com/package/@mojilibrary/icons"><img src="https://img.shields.io/npm/v/%40mojilibrary%2Ficons?label=svg&labelColor=141416&color=d83f21" alt="SVG package version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-d83f21?labelColor=141416" alt="MIT licence"></a>
 </p>
 
@@ -56,7 +57,7 @@ import { ArrowUp } from '@mojilibrary/vue';
 
 Each icon is its own component, so your app only ships the ones you use (one icon is under 1 KB). They work with Vite, Next.js and Nuxt, including server rendering.
 
-**SVG files, without a framework** (on npm from version 0.9.0)
+**SVG files, without a framework**
 
 ```sh
 npm install @mojilibrary/icons
